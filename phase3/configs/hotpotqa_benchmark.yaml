@@ -1,0 +1,102 @@
+dataset:
+  path: phase3/data/hotpotqa_sample_with_embeddings.jsonl
+  batch_size: 8
+  top_k: 20
+retrievers:
+- name: random_baseline
+  type: random
+  params:
+    seed: 7
+- name: bm25_baseline
+  type: bm25
+  params:
+    k1: 1.2
+    b: 0.75
+- name: dense_baseline
+  type: dense
+  params:
+    graph_path: graphs/hotpotqa_graph_sample.npz
+    mapping_path: graphs/hotpotqa_graph_mapping.json
+- name: hybrid_bm25_dense
+  type: hybrid
+  params:
+    components:
+    - name: bm25_component
+      type: bm25
+      params:
+        k1: 1.2
+        b: 0.75
+    - name: dense_component
+      type: dense
+      params:
+        graph_path: graphs/hotpotqa_graph_sample.npz
+        mapping_path: graphs/hotpotqa_graph_mapping.json
+    weights:
+    - 1.0
+    - 1.0
+- name: gcr_fast
+  type: gcr
+  params:
+    graph_path: graphs/hotpotqa_graph_sample.npz
+    mapping_path: graphs/hotpotqa_graph_mapping.json
+    particles: 100
+    max_steps: 32
+    alpha: 0.2
+    beta: 0.8
+    temperature: 1.5
+    gamma: 0.98
+    threshold_k: 0.3
+    random_jump_prob: 0.05
+    min_contexts: 5
+    seeds:
+    - 7
+    - 17
+    - 27
+    - 37
+    - 47
+- name: gcr_boosted
+  type: gcr
+  params:
+    graph_path: graphs/hotpotqa_graph_sample.npz
+    mapping_path: graphs/hotpotqa_graph_mapping.json
+    particles: 200
+    max_steps: 32
+    alpha: 0.2
+    beta: 0.8
+    temperature: 1.5
+    gamma: 0.95
+    threshold_k: 0.3
+    random_jump_prob: 0.05
+    min_contexts: 5
+    seeds:
+    - 7
+    - 17
+    - 27
+    - 37
+    - 47
+- name: gcr_short
+  type: gcr
+  params:
+    graph_path: graphs/hotpotqa_graph_sample.npz
+    mapping_path: graphs/hotpotqa_graph_mapping.json
+    particles: 200
+    max_steps: 16
+    alpha: 0.2
+    beta: 0.8
+    temperature: 1.5
+    gamma: 0.95
+    threshold_k: 0.3
+    random_jump_prob: 0.05
+    min_contexts: 5
+    seeds:
+    - 7
+    - 17
+    - 27
+    - 37
+    - 47
+metrics:
+  ks:
+  - 5
+  - 10
+  - 20
+output_dir: phase3/results/hotpotqa_benchmark

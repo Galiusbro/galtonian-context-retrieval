@@ -18,14 +18,14 @@ retrievers:
     params:
       graph_path: graphs/hotpotqa_graph_sample.npz
       mapping_path: graphs/hotpotqa_graph_mapping.json
-      # Агрессивная оптимизация для скорости
-      particles: 100          # Еще меньше частиц
-      max_steps: 32           # Еще меньше шагов
-      alpha: 0.2             # Оптимальное
-      beta: 0.8              # Оптимальное
-      temperature: 1.5         # Оптимальное
-      gamma: 0.98            # Оптимальное
-      threshold_k: 0.3       # Более агрессивный порог
+      # Aggressive speed-oriented settings
+      particles: 100          # fewer particles
+      max_steps: 32           # fewer steps
+      alpha: 0.2             # tuned in phases 0-2
+      beta: 0.8              # tuned in phases 0-2
+      temperature: 1.5         # tuned in phases 0-2
+      gamma: 0.98            # tuned in phases 0-2
+      threshold_k: 0.3       # aggressive threshold
       random_jump_prob: 0.05
       min_contexts: 5
 

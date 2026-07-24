@@ -283,9 +283,18 @@ class HybridRetriever(Retriever):
             retr_results = retr.retrieve(batch, top_k=top_k * 2)
             for idx, contexts in enumerate(retr_results):
                 store = aggregated[idx]
+                if not contexts:
+                    continue
+                # Min-max normalize scores within this retriever's list:
+                # BM25 scores, cosine similarities, and raw activation
+                # counts live on incomparable scales.
+                raw = [ctx.score for ctx in contexts]
+                lo, hi = min(raw), max(raw)
+                span = hi - lo
                 for ctx in contexts:
+                    normalized = (ctx.score - lo) / span if span > 0 else 1.0
+                    new_score = normalized * weight
                     prev = store.get(ctx.doc_id)
-                    new_score = ctx.score * weight
                     if prev is None or new_score > prev.score:
                         store[ctx.doc_id] = dataclasses.replace(
                             ctx,

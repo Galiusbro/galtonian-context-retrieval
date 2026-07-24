@@ -1,0 +1,27 @@
+# Lean base config for phase4 ablations: GCR only (single seed).
+dataset:
+  path: phase3/data/hotpotqa_sample_with_embeddings.jsonl
+  batch_size: 8
+  top_k: 20
+
+retrievers:
+  - name: gcr_boosted
+    type: gcr
+    params:
+      graph_path: graphs/hotpotqa_graph_sample.npz
+      mapping_path: graphs/hotpotqa_graph_mapping.json
+      particles: 200
+      max_steps: 32
+      alpha: 0.2
+      beta: 0.8
+      temperature: 1.5
+      gamma: 0.95
+      threshold_k: 0.3
+      random_jump_prob: 0.05
+      min_contexts: 5
+      seed: 7
+
+metrics:
+  ks: [5, 10, 20]
+
+output_dir: phase3/results/ablation_base

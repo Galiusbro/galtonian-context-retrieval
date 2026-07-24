@@ -15,6 +15,7 @@ from phase3.eval_runner import run_evaluation
 
 
 ABLATION_VARIANTS: Dict[str, Dict[str, object]] = {
+    "full": {"params": {}},
     "alpha_zero": {"params": {"alpha": 0.0}},
     "beta_zero": {"params": {"beta": 0.0}},
     "no_decay": {"params": {"gamma": 1.0}},
@@ -64,10 +65,11 @@ def main() -> None:
 
 def run_evaluation_dict(config_dict: Dict[str, object]) -> Dict[str, object]:
     tmp_path = Path(".phase4_tmp_config.yaml")
-    tmp_path.write_text(yaml.safe_dump(config_dict), encoding="utf-8")
-    summary = run_evaluation(tmp_path)
-    tmp_path.unlink(missing_ok=True)
-    return summary
+    try:
+        tmp_path.write_text(yaml.safe_dump(config_dict), encoding="utf-8")
+        return run_evaluation(tmp_path)
+    finally:
+        tmp_path.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

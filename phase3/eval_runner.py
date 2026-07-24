@@ -41,9 +41,18 @@ def build_retriever(entry: Dict[str, object], corpus: data.Corpus) -> Retriever:
             b=float(params.get("b", 0.75)),
         )
     elif retr_type == "dense":
-        doc_embeddings = np.load(Path(params["doc_embeddings"]))
-        with Path(params["doc_ids"]).open("r", encoding="utf-8") as fp:
-            doc_ids = [line.strip() for line in fp]
+        if "graph_path" in params:
+            # Reuse the GCR graph artifact: node embeddings + node->doc mapping.
+            artifacts = load_graph_from_npz(
+                graph_path=Path(params["graph_path"]),
+                mapping_path=Path(params["mapping_path"]),
+            )
+            doc_embeddings = artifacts.graph.embeddings
+            doc_ids = [artifacts.node_to_doc[i] for i in range(len(artifacts.node_to_doc))]
+        else:
+            doc_embeddings = np.load(Path(params["doc_embeddings"]))
+            with Path(params["doc_ids"]).open("r", encoding="utf-8") as fp:
+                doc_ids = [line.strip() for line in fp]
 
         if "query_encoder_module" in params:
             raise NotImplementedError(
@@ -99,6 +108,32 @@ def build_retriever(entry: Dict[str, object], corpus: data.Corpus) -> Retriever:
     return retriever
 
 
+def _evaluate_once(
+    retriever: Retriever,
+    dataset,
+    batch_size: int,
+    top_k: int,
+    ks: List[int],
+):
+    start_time = time.perf_counter()
+    all_results: List[List] = []
+    for batch in dataset.batches(batch_size):
+        contexts = retriever.retrieve(batch, top_k=top_k)
+        all_results.extend(contexts)
+    elapsed = time.perf_counter() - start_time
+
+    metrics_dict = metrics_to_dict(evaluate_retrieval(dataset.examples, all_results, ks))
+    metrics_dict["latency_sec"] = elapsed
+    return metrics_dict, all_results
+
+
+def _aggregate_seed_metrics(per_seed: List[Dict[str, float]]):
+    keys = per_seed[0].keys()
+    mean = {k: float(np.mean([m[k] for m in per_seed])) for k in keys}
+    std = {k: float(np.std([m[k] for m in per_seed])) for k in keys}
+    return mean, std
+
+
 def run_evaluation(config_path: Path) -> Dict[str, object]:
     config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
 
@@ -111,11 +146,6 @@ def run_evaluation(config_path: Path) -> Dict[str, object]:
     metrics_cfg = config.get("metrics", {})
     ks = metrics_cfg.get("ks", [5, 10, 20])
 
-    retrievers_cfg = config["retrievers"]
-    retrievers: List[Retriever] = [
-        build_retriever(entry, dataset.corpus) for entry in retrievers_cfg
-    ]
-
     output_dir = Path(config.get("output_dir", "phase3/results/run"))
     output_dir.mkdir(parents=True, exist_ok=True)
 
@@ -124,22 +154,45 @@ def run_evaluation(config_path: Path) -> Dict[str, object]:
         "retrievers": [],
     }
 
-    for retriever in retrievers:
-        start_time = time.perf_counter()
-        all_results: List[List] = []
-        for batch in dataset.batches(batch_size):
-            contexts = retriever.retrieve(batch, top_k=top_k)
-            all_results.extend(contexts)
-        elapsed = time.perf_counter() - start_time
+    for entry in config["retrievers"]:
+        params = entry.get("params", {}) or {}
+        seeds = params.get("seeds")
 
-        metrics = evaluate_retrieval(dataset.examples, all_results, ks)
-        metrics_dict = metrics_to_dict(metrics)
-        metrics_dict["latency_sec"] = elapsed
+        if seeds and entry["type"] == "gcr":
+            # Multi-seed evaluation: rebuild the retriever per seed and
+            # report mean ± std instead of a single-run point estimate.
+            per_seed_metrics: List[Dict[str, float]] = []
+            all_results: List[List] = []
+            for seed_idx, seed in enumerate(seeds):
+                seed_entry = dict(entry)
+                seed_entry["params"] = {**params, "seed": int(seed)}
+                seed_entry["params"].pop("seeds", None)
+                retriever = build_retriever(seed_entry, dataset.corpus)
+                metrics_dict, seed_results = _evaluate_once(
+                    retriever, dataset, batch_size, top_k, ks
+                )
+                per_seed_metrics.append(metrics_dict)
+                if seed_idx == 0:
+                    all_results = seed_results
 
-        retr_summary = {
-            "name": getattr(retriever, "name", retriever.__class__.__name__),
-            "metrics": metrics_dict,
-        }
+            mean_metrics, std_metrics = _aggregate_seed_metrics(per_seed_metrics)
+            retr_summary = {
+                "name": entry.get("name", entry["type"]),
+                "metrics": mean_metrics,
+                "metrics_std": std_metrics,
+                "seeds": [int(s) for s in seeds],
+                "per_seed": per_seed_metrics,
+            }
+        else:
+            retriever = build_retriever(entry, dataset.corpus)
+            metrics_dict, all_results = _evaluate_once(
+                retriever, dataset, batch_size, top_k, ks
+            )
+            retr_summary = {
+                "name": getattr(retriever, "name", retriever.__class__.__name__),
+                "metrics": metrics_dict,
+            }
+
         summary["retrievers"].append(retr_summary)
 
         retrieval_output = []
