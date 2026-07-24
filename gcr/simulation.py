@@ -1,9 +1,9 @@
 from __future__ import annotations
 
 import dataclasses
-import math
+
 import time
-from typing import List, Optional, Sequence
+from typing import List, Sequence
 
 import numpy as np
 
@@ -51,13 +51,10 @@ def _cosine_similarity_to_query(
     return graph.embeddings[np.array(nodes)] @ query
 
 
-def _top_k_similar_nodes(
-    graph: Graph, query: np.ndarray, top_k: int, rng: np.random.Generator
-) -> np.ndarray:
+def _top_k_similar_nodes(graph: Graph, query: np.ndarray, top_k: int) -> np.ndarray:
+    """Nodes most similar to the query — computed once per simulation."""
     sims = graph.embeddings @ query
-    candidates = np.argpartition(sims, -top_k)[-top_k:]
-    rng.shuffle(candidates)
-    return candidates
+    return np.argpartition(sims, -top_k)[-top_k:]
 
 
 def _run_particle(
@@ -65,13 +62,9 @@ def _run_particle(
     config: SimulationConfig,
     query: Query,
     rng: np.random.Generator,
-    precomputed_path: Optional[List[int]] = None,
+    start_nodes: np.ndarray,
 ) -> List[int]:
-    if precomputed_path is not None:
-        return list(precomputed_path)
-
-    start_nodes = _top_k_similar_nodes(graph, query.vector, config.start_top_k, rng)
-    current = int(start_nodes[0])
+    current = int(rng.choice(start_nodes))
     path: List[int] = [current]
     energy = 1.0
     steps = 0
@@ -82,44 +75,45 @@ def _run_particle(
         if len(neighbors) == 0:
             break
 
-        if config.transition_mode == "random" or (
-            config.alpha == 0.0 and config.beta == 0.0
-        ):
-            probs = np.full(len(neighbors), 1.0 / len(neighbors))
-        else:
-            logits = (
-                config.alpha
-                * _cosine_similarity_to_query(graph, neighbors, query.vector)
-                + config.beta * weights
-            )
-
-            if config.transition_mode == "linear":
-                logits = logits - logits.min()
-                if np.allclose(logits, 0.0):
-                    probs = np.full(len(neighbors), 1.0 / len(neighbors))
-                else:
-                    probs = logits / logits.sum()
-            else:
-                temp = max(config.temperature, 1e-6)
-                shifted = logits / temp
-                shifted = shifted - np.max(shifted)
-                exp_vals = np.exp(shifted)
-                denom = exp_vals.sum()
-                if denom == 0.0 or not np.isfinite(denom):
-                    probs = np.full(len(neighbors), 1.0 / len(neighbors))
-                else:
-                    probs = exp_vals / denom
-
+        # A "random jump" hops to a uniformly random *neighbor* (a local
+        # exploration kick, not a global teleport). Checked before the
+        # transition probabilities so the softmax is skipped on jump steps.
         if config.random_jump_prob > 0 and rng.random() < config.random_jump_prob:
             current = int(rng.choice(neighbors))
         else:
+            if config.transition_mode == "random" or (
+                config.alpha == 0.0 and config.beta == 0.0
+            ):
+                probs = np.full(len(neighbors), 1.0 / len(neighbors))
+            else:
+                logits = (
+                    config.alpha
+                    * _cosine_similarity_to_query(graph, neighbors, query.vector)
+                    + config.beta * weights
+                )
+
+                if config.transition_mode == "linear":
+                    logits = logits - logits.min()
+                    if np.allclose(logits, 0.0):
+                        probs = np.full(len(neighbors), 1.0 / len(neighbors))
+                    else:
+                        probs = logits / logits.sum()
+                else:
+                    temp = max(config.temperature, 1e-6)
+                    shifted = logits / temp
+                    shifted = shifted - np.max(shifted)
+                    exp_vals = np.exp(shifted)
+                    denom = exp_vals.sum()
+                    if denom == 0.0 or not np.isfinite(denom):
+                        probs = np.full(len(neighbors), 1.0 / len(neighbors))
+                    else:
+                        probs = exp_vals / denom
+
             current = int(rng.choice(neighbors, p=probs))
 
         path.append(current)
         energy *= config.gamma
         steps += 1
-        if math.isclose(config.gamma, 1.0) and steps >= config.max_steps:
-            break
 
     return path
 
@@ -135,18 +129,19 @@ def run_simulation(
 
     start_time = time.perf_counter()
 
+    # The top-k start candidates depend only on the query — compute once,
+    # not once per particle (this was the dominant per-query cost).
+    start_nodes = _top_k_similar_nodes(graph, query.vector, config.start_top_k)
+
     if config.fixed_trajectory:
-        base_path = _run_particle(graph, config, query, rng)
-        for _ in range(config.n_particles):
-            for node in base_path:
-                activation[node] += 1
+        base_path = _run_particle(graph, config, query, rng, start_nodes)
+        np.add.at(activation, base_path, float(config.n_particles))
         if config.store_paths:
             stored_paths = [base_path]
     else:
         for particle_idx in range(config.n_particles):
-            path = _run_particle(graph, config, query, rng)
-            for node in path:
-                activation[node] += 1
+            path = _run_particle(graph, config, query, rng, start_nodes)
+            np.add.at(activation, path, 1.0)
             if config.store_paths and particle_idx < config.paths_sample:
                 stored_paths.append(path)
 
