@@ -1,0 +1,13 @@
+# Core (library + statistics + plots)
+numpy>=1.26
+matplotlib>=3.8
+pandas>=2.0
+PyYAML>=6.0
+
+# Retrieval baselines and dataset preparation (phases 3-5)
+rank-bm25>=0.2.2
+datasets>=2.19
+sentence-transformers>=2.6
+
+# Development
+pytest>=8.0
