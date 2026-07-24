@@ -27,21 +27,32 @@ def _recall_at_k(example: EvaluationExample, contexts: Sequence[RetrievedContext
 
 
 def _precision_at_k(example: EvaluationExample, contexts: Sequence[RetrievedContext], k: int) -> float:
+    """Standard precision@k: hits divided by k.
+
+    Dividing by ``min(k, len(contexts))`` (a previous version did) silently
+    favors retrievers that return fewer than k documents.
+    """
     if k == 0:
         return 0.0
     positives = set(example.positive_doc_ids)
     retrieved = {ctx.doc_id for ctx in contexts[:k]}
-    return len(retrieved & positives) / min(k, len(contexts))
+    return len(retrieved & positives) / k
 
 
 def _ndcg_at_k(example: EvaluationExample, contexts: Sequence[RetrievedContext], k: int) -> float:
+    """Standard nDCG@k with binary relevance.
+
+    IDCG is computed from the number of known positives (capped at k) —
+    not from the retrieved list, which would score "found 1 of 3 gold
+    documents at rank 1" as a perfect 1.0.
+    """
     positives = set(example.positive_doc_ids)
-    gains = [1.0 if ctx.doc_id in positives else 0.0 for ctx in contexts[:k]]
-    if not gains:
+    if not positives:
         return 0.0
+    gains = [1.0 if ctx.doc_id in positives else 0.0 for ctx in contexts[:k]]
     dcg = sum(g / np.log2(idx + 2) for idx, g in enumerate(gains))
-    ideal_gains = sorted(gains, reverse=True)
-    idcg = sum(g / np.log2(idx + 2) for idx, g in enumerate(ideal_gains))
+    ideal_count = min(k, len(positives))
+    idcg = sum(1.0 / np.log2(idx + 2) for idx in range(ideal_count))
     return dcg / idcg if idcg > 0 else 0.0
 
 
