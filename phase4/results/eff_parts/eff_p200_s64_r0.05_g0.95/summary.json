@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "batch_size": 8,
+    "path": "phase3/data/hotpotqa_sample_with_embeddings.jsonl",
+    "top_k": 20
+  },
+  "retrievers": [
+    {
+      "name": "gcr_boosted",
+      "metrics": {
+        "average_context_size": 20.0,
+        "coverage_rate": 0.86,
+        "recall@5": 0.18,
+        "recall@10": 0.35,
+        "recall@20": 0.57,
+        "precision@5": 0.07200000000000002,
+        "precision@10": 0.07000000000000003,
+        "precision@20": 0.05699999999999998,
+        "ndcg@5": 0.11664355513770298,
+        "ndcg@10": 0.18463487405861417,
+        "ndcg@20": 0.25312166280271814,
+        "latency_sec": 14.021185007004533
+      }
+    }
+  ]
+}

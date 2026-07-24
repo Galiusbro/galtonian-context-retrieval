@@ -1,75 +1,38 @@
-# Galtonian Context Retrieval – Phase Summary
+# GCR Project Report
 
-## Overview
+Compact summary of the five-phase study. Canonical numbers and methodology live in [PAPER_EN.md](PAPER_EN.md); every figure below regenerates from the commands in the repository README.
 
-This project investigates **Galtonian Context Retrieval (GCR)** as an adaptive alternative to traditional top-*k* retrieval in RAG systems. Over five phases we validated the intuition, stress-tested the stochastic process, integrated GCR into a retrieval stack, assessed efficiency at scale, and built interpretability tooling.
+## Headline results (HotpotQA sample: 50 queries, 500-doc pooled corpus)
 
-## Phase Highlights
+| Retriever | Recall@20 | NDCG@10 | Latency (50 q) |
+|-----------|-----------|---------|----------------|
+| Dense top-k (MiniLM) | **0.92** | **0.83** | ~0 s |
+| Hybrid BM25+Dense | **0.95** | 0.78 | 0.05 s |
+| BM25 | 0.87 | 0.67 | 0.04 s |
+| GCR-short (N=200, steps=16) | 0.82 ± 0.01 | 0.58 | 3.2 s |
+| GCR-boosted (N=200, steps=32) | 0.78 ± 0.01 | 0.53 | 5.8 s |
 
-| Phase | Focus | Key Outcomes |
-|-------|-------|--------------|
-| 0 | Quick prototype | Interactive micro-graph demo produced bell-shaped activation distributions and motivated further study. |
-| 1 | Statistical validation | Established CLT trends, Q–Q diagnostics, ablation of transition regimes, and adaptive μ+kσ threshold. |
-| 2 | Hypothesis testing | Formal CLT/adaptive experiments with multi-seed aggregation; tracked skewness/kurtosis and threshold behaviour. |
-| 3 | RAG integration | Implemented evaluation runner, retrievers (BM25, dense, GCR, random, hybrid), and produced baseline metrics on HotpotQA. |
-| 4 | Ablation & efficiency | Automated ablations (α=0, β=0, γ=1, random walk, top-k), parameter sweeps, and synthetic scaling benchmark. |
-| 5 | Interpretability | Visualisation and qualitative comparison scripts for user-facing analysis. |
+GCR rows: mean ± std over 5 seeds. Bootstrap 95% CIs in `phase3/results/hotpotqa_benchmark/bootstrap_ci.json`.
 
-## Quantitative Summary
+## What held up
 
-### Retrieval quality (HotpotQA sample, top_k=20)
+- **Adaptive context sizing on real data:** with the cap lifted, μ+1σ selects 51–69 documents per query (median 61, vs a 100 cap) at unchanged recall@20 — the mechanism's core promise, demonstrated.
+- **Stability:** GCR variance across 5 seeds is small (±0.01 recall@20).
+- **Interpretability tooling:** per-query activation landscapes and retriever comparisons work end-to-end.
 
-| Retriever | Recall@5 | Recall@10 | Recall@20 | NDCG@10 | Coverage | Latency (s) |
-|-----------|----------|-----------|-----------|---------|----------|-------------|
-| Random | 0.02 | 0.04 | 0.08 | 0.04 | 0.16 | 0.005 |
-| BM25 baseline | **0.64** | **0.78** | **0.87** | **0.79** | 0.98 | **0.04** |
-| GCR fast (N=100, steps=32, γ=0.95) | 0.50 | 0.71 | 0.78 | 0.52 | 0.98 | 3.06 |
-| GCR boosted (N=200, steps=32, jump=0.05) | 0.52 | 0.74 | **0.80** | 0.63 | 0.98 | 6.09 |
+## What did not hold up (reported plainly)
 
-**Insights**
-* GCR achieves competitive recall with BM25 when configured for low latency (fast) or higher quality (boosted).
-* Adaptive μ+kσ threshold maintains coverage comparable to top-*k* while reducing redundant documents inside the cluster.
+- **Dense top-k — GCR's own anchor operation — beats every walk configuration.** The walk loses information; the shorter it is, the less it loses (r(steps, recall@20) = −0.97).
+- **The activation distribution is heavy-tailed, not normal**, and KS distance grows with N. The μ+kσ rule stands as a dispersion-based cutoff, not a CLT consequence.
+- **Energy decay (γ) is inert in every practical regime** (binds only past ~135 steps, where recall has already collapsed to 0.14–0.17).
+- **On this small corpus, ablations show start-node locality does most of the recall work** — even a uniform random walk matches recall@20 at 32 steps; guided transitions affect only ranking, modestly.
 
-### Ablation effects (recall@20 / NDCG@20 / latency)
+## Recommended configurations
 
-| Variant | ΔRecall | ΔNDCG | ΔCoverage | Latency (s) |
-|---------|---------|-------|-----------|-------------|
-| α=0 (no query bias) | 0.00 | 0.00 | 0.00 | 12.3 |
-| β=0 (no graph bias) | 0.00 | +0.02 | +0.02 | 12.1 |
-| γ=1 (no decay) | +0.02 | +0.03 | +0.02 | 12.5 |
-| Random walk | –0.14 | –0.10 | –0.22 | **3.3** |
-| Top-*k* selection | +0.02 | +0.03 | +0.02 | 12.8 |
+- Quality-focused GCR: **N=200, steps=16, γ=0.95, jump=0.05, threshold_k=0.3** (recall@20 0.82 ± 0.01, ~64 ms/query).
+- Context-budget mode: same, threshold_k=1.0 with top_k=100 — per-query 51–69 documents at unchanged recall@20.
+- If you just need retrieval quality on a corpus of this size: use dense top-k or the normalized BM25+dense hybrid.
 
-**Interpretation**
-* Both query and graph influences are important; removing either stalls improvements.
-* Random walk dramatically lowers quality despite reduced latency, highlighting the necessity of structured transitions.
-* Switching to deterministic top-*k* retains quality but loses adaptive size control.
+## Limitations
 
-### Efficiency trends
-
-* Highest recall@20 (0.80) at `N=200`, `steps=32`, `jump=0.05`, `γ=0.95` with ~6 s latency.
-* Best latency/quality trade-off at `N=100`, `steps=32`, `jump=0`, `γ=0.95` (~3 s, recall@20=0.77).
-* Correlation analysis: recall decreases sharply with large `max_steps`; latency grows with particles and steps but is minimally affected by jump probability.
-
-## Interpretability Assets
-
-* `phase5/visualize_activation.py` renders activation histograms and node scatter plots and prints top contributing documents with μ/σ thresholds.
-* `phase5/compare_retrievers.py` contrasts retrieved contexts (e.g. BM25 vs GCR) for selected examples, enabling qualitative case studies.
-* Sample figure: `phase5/figures/hotpot_example.png` illustrates activation landscape for a HotpotQA question.
-
-## Recommended Configurations
-
-| Scenario | Parameters |
-|----------|------------|
-| **GCR fast** | `N=100`, `max_steps=32`, `γ=0.95`, `random_jump_prob=0.0`, `threshold_k=0.5`. |
-| **GCR boosted** | `N=200`, `max_steps=32`, `γ=0.95`, `random_jump_prob=0.05`. |
-| **Visualisation defaults** | Use *fast* config for responsiveness. |
-
-## Next Steps
-
-1. **Phase 5 extensions**: curate qualitative stories (simple/complex/multi-hop queries), gather annotator feedback on interpretability, and explore interactive demos.
-2. **Hybrid retrievers**: combine BM25 and GCR to boost tail-coverage without sacrificing precision.
-3. **Scalability**: refine `phase4/scaling.py` with FAISS/HNSW prefiltering and run on million-node graphs.
-4. **Generation quality**: integrate RAG generation metrics (EM/F1/faithfulness) for end-to-end evaluation.
-
-All artefacts referenced above live under `phase3/`, `phase4/`, and `phase5/` directories; see the repository root README for quick navigation.
+50 queries (wide CIs), 500-document pooled corpus, hyperparameters explored on the evaluation set, single embedding model, retrieval-only metrics. See paper §6.

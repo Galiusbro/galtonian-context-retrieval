@@ -1,0 +1,34 @@
+[
+  {
+    "particles": 400,
+    "max_steps": 64,
+    "random_jump_prob": 0.05,
+    "gamma": 0.95,
+    "results": {
+      "dataset": {
+        "batch_size": 8,
+        "path": "phase3/data/hotpotqa_sample_with_embeddings.jsonl",
+        "top_k": 20
+      },
+      "retrievers": [
+        {
+          "name": "gcr_boosted",
+          "metrics": {
+            "average_context_size": 20.0,
+            "coverage_rate": 0.9,
+            "recall@5": 0.16,
+            "recall@10": 0.4,
+            "recall@20": 0.59,
+            "precision@5": 0.06400000000000002,
+            "precision@10": 0.08000000000000003,
+            "precision@20": 0.058999999999999976,
+            "ndcg@5": 0.10676350657991,
+            "ndcg@10": 0.20071219209094607,
+            "ndcg@20": 0.2601523975514858,
+            "latency_sec": 24.215793928000494
+          }
+        }
+      ]
+    }
+  }
+]

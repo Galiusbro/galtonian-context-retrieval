@@ -65,7 +65,7 @@ def load_dataset_from_jsonl(path: Path) -> EvaluationDataset:
         "positive_doc_ids": ["doc_a", ...],
         "query_embedding": [...],                # optional
         "metadata": {...},                       # optional
-        "documents": [                           # указывается только в первой строке или отдельным файлом
+        "documents": [                           # may appear on the first line only, or in a separate файлом
             {"doc_id": "...", "text": "...", "title": "...", "metadata": {...}},
             ...
         ]

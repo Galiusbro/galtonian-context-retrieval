@@ -1,0 +1,136 @@
+{
+  "dataset": {
+    "path": "phase3/data/hotpotqa_sample_with_embeddings.jsonl",
+    "batch_size": 8,
+    "top_k": 100
+  },
+  "retrievers": [
+    {
+      "name": "bm25_reference",
+      "metrics": {
+        "average_context_size": 100.0,
+        "coverage_rate": 1.0,
+        "recall@5": 0.64,
+        "recall@10": 0.78,
+        "recall@20": 0.87,
+        "precision@5": 0.256,
+        "precision@10": 0.15600000000000006,
+        "precision@20": 0.08700000000000001,
+        "ndcg@5": 0.6182329657382313,
+        "ndcg@10": 0.6740144573208482,
+        "ndcg@20": 0.7031670423860105,
+        "latency_sec": 0.051849126000888646
+      }
+    },
+    {
+      "name": "gcr_adaptive_k05",
+      "metrics": {
+        "average_context_size": 97.876,
+        "coverage_rate": 0.984,
+        "recall@5": 0.612,
+        "recall@10": 0.738,
+        "recall@20": 0.78,
+        "precision@5": 0.24479999999999996,
+        "precision@10": 0.1476,
+        "precision@20": 0.078,
+        "ndcg@5": 0.4824435631393613,
+        "ndcg@10": 0.5337476292285424,
+        "ndcg@20": 0.547307825141559,
+        "latency_sec": 5.830557735796901
+      },
+      "metrics_std": {
+        "average_context_size": 0.4545591270670979,
+        "coverage_rate": 0.008000000000000007,
+        "recall@5": 0.035440090293338694,
+        "recall@10": 0.014696938456699081,
+        "recall@20": 0.012649110640673528,
+        "precision@5": 0.014176036117335483,
+        "precision@10": 0.0029393876913398178,
+        "precision@20": 0.001264911064067353,
+        "ndcg@5": 0.03121446554556182,
+        "ndcg@10": 0.018932969895902648,
+        "ndcg@20": 0.016615397272384036,
+        "latency_sec": 0.1398634412419266
+      },
+      "seeds": [
+        7,
+        17,
+        27,
+        37,
+        47
+      ],
+      "per_seed": [
+        {
+          "average_context_size": 98.48,
+          "coverage_rate": 0.98,
+          "recall@5": 0.6,
+          "recall@10": 0.72,
+          "recall@20": 0.77,
+          "precision@5": 0.23999999999999994,
+          "precision@10": 0.14400000000000002,
+          "precision@20": 0.077,
+          "ndcg@5": 0.4713973014890409,
+          "ndcg@10": 0.5195785901619332,
+          "ndcg@20": 0.5364684058366055,
+          "latency_sec": 5.829939044997445
+        },
+        {
+          "average_context_size": 97.5,
+          "coverage_rate": 0.98,
+          "recall@5": 0.55,
+          "recall@10": 0.75,
+          "recall@20": 0.8,
+          "precision@5": 0.21999999999999997,
+          "precision@10": 0.15,
+          "precision@20": 0.08,
+          "ndcg@5": 0.428868809400079,
+          "ndcg@10": 0.5106120592034089,
+          "ndcg@20": 0.5256769723818352,
+          "latency_sec": 5.67164950199367
+        },
+        {
+          "average_context_size": 97.24,
+          "coverage_rate": 1.0,
+          "recall@5": 0.65,
+          "recall@10": 0.76,
+          "recall@20": 0.79,
+          "precision@5": 0.25999999999999995,
+          "precision@10": 0.15200000000000002,
+          "precision@20": 0.079,
+          "ndcg@5": 0.5218147582428997,
+          "ndcg@10": 0.5660240321956072,
+          "ndcg@20": 0.5752822077764481,
+          "latency_sec": 5.679647626995575
+        },
+        {
+          "average_context_size": 98.22,
+          "coverage_rate": 0.98,
+          "recall@5": 0.64,
+          "recall@10": 0.73,
+          "recall@20": 0.77,
+          "precision@5": 0.256,
+          "precision@10": 0.146,
+          "precision@20": 0.077,
+          "ndcg@5": 0.49736765201436356,
+          "ndcg@10": 0.5352966260717641,
+          "ndcg@20": 0.5484839172712862,
+          "latency_sec": 6.014036335996934
+        },
+        {
+          "average_context_size": 97.94,
+          "coverage_rate": 0.98,
+          "recall@5": 0.62,
+          "recall@10": 0.73,
+          "recall@20": 0.77,
+          "precision@5": 0.24799999999999997,
+          "precision@10": 0.146,
+          "precision@20": 0.077,
+          "ndcg@5": 0.4927692945504235,
+          "ndcg@10": 0.5372268385099984,
+          "ndcg@20": 0.55062762244162,
+          "latency_sec": 5.957516169000883
+        }
+      ]
+    }
+  ]
+}

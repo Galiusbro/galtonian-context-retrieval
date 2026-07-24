@@ -2,9 +2,9 @@
 """Phase 0 prototype for Galtonian Context Retrieval (GCR).
 
 This script generates a synthetic micro-graph and runs the stochastic
-particle-based activation process described in docs/plan.md (Фаза 0).
+particle-based activation process described in docs/plan.md (Phase 0).
 It renders the evolving activation histogram alongside the graph layout
-so the "колоколообразная" форма распределения видна вживую.
+so the emerging shape of the activation distribution is visible live.
 """
 
 from __future__ import annotations
@@ -101,13 +101,13 @@ def build_micro_graph(
 
 @dataclasses.dataclass
 class SimulationParams:
-    alpha: float = 0.3  # Меньше веса на query - больше исследования
-    beta: float = 0.7  # Больше веса на структуру графа
-    temperature: float = 1.5  # Больше случайности в переходах
-    gamma: float = 0.95  # Медленнее затухание энергии
-    epsilon: float = 0.01  # Больше шагов для частиц
-    n_particles_total: int = 500  # Больше частиц для лучшего покрытия
-    particles_per_frame: int = 10  # Больше частиц за кадр
+    alpha: float = 0.3  # less query pull -> more exploration
+    beta: float = 0.7  # more weight on graph structure
+    temperature: float = 1.5  # more randomness in transitions
+    gamma: float = 0.95  # slower energy decay
+    epsilon: float = 0.01  # longer particle lifetimes
+    n_particles_total: int = 500  # more particles for better coverage
+    particles_per_frame: int = 10  # particles animated per frame
     seed: int = 42
 
 
@@ -125,12 +125,12 @@ class SimulationState:
             return
 
         start_nodes = top_similar_nodes(
-            self.graph.embeddings, self.query, top_k=5, rng=self.rng  # Больше стартовых узлов
+            self.graph.embeddings, self.query, top_k=5, rng=self.rng  # wider start set
         )
         current = self.rng.choice(start_nodes)
         energy = 1.0
         steps = 0
-        max_steps = 100  # Ограничение на максимальное количество шагов
+        max_steps = 100  # hard cap on particle steps
 
         self.activation[current] += 1
         while energy > self.params.epsilon and steps < max_steps:
@@ -139,17 +139,17 @@ class SimulationState:
             if len(neighbors) == 0:
                 break
 
-            # Добавляем небольшой шум для избежания застревания
+            # Small noise to avoid getting stuck
             noise = self.rng.normal(0, 0.1, size=len(neighbors))
             logits = (
                 self.params.alpha * similarity_to_query(self.graph, neighbors, self.query)
                 + self.params.beta * weights
-                + noise  # Шум для разнообразия
+                + noise  # noise for diversity
             )
             probs = softmax(logits / max(self.params.temperature, 1e-6))
             
-            # Иногда делаем случайный переход для исследования
-            if self.rng.random() < 0.1:  # 10% случайных переходов
+            # Occasional random transition for exploration
+            if self.rng.random() < 0.1:  # 10% random transitions
                 current = int(self.rng.choice(neighbors))
             else:
                 current = int(self.rng.choice(neighbors, p=probs))
@@ -365,7 +365,7 @@ def print_analysis(activation: np.ndarray, params: SimulationParams) -> None:
     
     print()
     
-    # Bell curve criteria - анализируем только активированные узлы
+    # Bell curve criteria - only activated nodes are analyzed
     activated_nodes = activation[activation > 0]
     if len(activated_nodes) > 0:
         activated_mu = np.mean(activated_nodes)
@@ -397,7 +397,7 @@ def print_analysis(activation: np.ndarray, params: SimulationParams) -> None:
             bell_score = (within_1sigma / expected_1sigma + within_2sigma / expected_2sigma) / 2
             print(f"  Bell curve score: {bell_score:.3f} (1.0 = perfect bell)")
             
-            # Проверяем, есть ли "хвосты" - узлы с низкой активацией
+            # Check for tails - nodes with low activation
             low_activation = np.sum(activated_nodes < activated_mu - activated_sigma)
             high_activation = np.sum(activated_nodes > activated_mu + activated_sigma)
             print(f"  Low activation nodes: {low_activation} (should be ~16%)")
