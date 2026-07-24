@@ -1,0 +1,109 @@
+{
+  "ablations": {
+    "alpha_zero": {
+      "recall@20": 0.56,
+      "ndcg@20": 0.32660270169154615,
+      "coverage_rate": 0.86,
+      "latency_sec": 12.322216375003336,
+      "precision@20": 0.05599999999999999,
+      "recall_delta": 0.0,
+      "ndcg_delta": 0.0,
+      "coverage_delta": 0.0
+    },
+    "beta_zero": {
+      "recall@20": 0.56,
+      "ndcg@20": 0.34291887069214566,
+      "coverage_rate": 0.88,
+      "latency_sec": 12.144163374992786,
+      "precision@20": 0.05599999999999998,
+      "recall_delta": 0.0,
+      "ndcg_delta": 0.016316169000599512,
+      "coverage_delta": 0.020000000000000018
+    },
+    "no_decay": {
+      "recall@20": 0.58,
+      "ndcg@20": 0.35577635707449295,
+      "coverage_rate": 0.88,
+      "latency_sec": 12.499941750022117,
+      "precision@20": 0.05799999999999999,
+      "recall_delta": 0.019999999999999907,
+      "ndcg_delta": 0.029173655382946806,
+      "coverage_delta": 0.020000000000000018
+    },
+    "random_walk": {
+      "recall@20": 0.42,
+      "ndcg@20": 0.22712532863636095,
+      "coverage_rate": 0.64,
+      "latency_sec": 3.296610041987151,
+      "precision@20": 0.04200000000000001,
+      "recall_delta": -0.14000000000000007,
+      "ndcg_delta": -0.0994773730551852,
+      "coverage_delta": -0.21999999999999997
+    },
+    "topk_selection": {
+      "recall@20": 0.58,
+      "ndcg@20": 0.35577635707449295,
+      "coverage_rate": 0.88,
+      "latency_sec": 12.78614395900513,
+      "precision@20": 0.05799999999999999,
+      "recall_delta": 0.019999999999999907,
+      "ndcg_delta": 0.029173655382946806,
+      "coverage_delta": 0.020000000000000018
+    }
+  },
+  "efficiency_summary": {
+    "best_recall": {
+      "particles": 200.0,
+      "max_steps": 32.0,
+      "random_jump": 0.05,
+      "gamma": 0.95,
+      "recall@20": 0.8,
+      "ndcg@20": 0.6262090289490558,
+      "coverage_rate": 0.98,
+      "latency_sec": 6.087314750009682,
+      "precision@20": 0.07999999999999999
+    },
+    "best_ndcg": {
+      "particles": 100.0,
+      "max_steps": 32.0,
+      "random_jump": 0.0,
+      "gamma": 0.95,
+      "recall@20": 0.77,
+      "ndcg@20": 0.6767236610094564,
+      "coverage_rate": 0.98,
+      "latency_sec": 3.0238944579905365,
+      "precision@20": 0.077
+    },
+    "best_speed": {
+      "particles": 100.0,
+      "max_steps": 32.0,
+      "random_jump": 0.0,
+      "gamma": 0.95,
+      "recall@20": 0.77,
+      "ndcg@20": 0.6767236610094564,
+      "coverage_rate": 0.98,
+      "latency_sec": 3.0238944579905365,
+      "precision@20": 0.077
+    },
+    "correlations": {
+      "recall_correlations": {
+        "particles": 0.029979246555154066,
+        "max_steps": -0.9822824913096869,
+        "random_jump": 0.02747643332334788,
+        "gamma": 2.865814314416309e-16,
+        "recall@20": 1.0,
+        "ndcg@20": 0.950473508143497,
+        "latency_sec": -0.5514116876730767
+      },
+      "latency_correlations": {
+        "particles": 0.7432497747575784,
+        "max_steps": 0.5675042498228321,
+        "random_jump": -0.005852219520555404,
+        "gamma": 0.0015018393597798468,
+        "recall@20": -0.5514116876730767,
+        "ndcg@20": -0.5491675700589645,
+        "latency_sec": 1.0
+      }
+    }
+  }
+}

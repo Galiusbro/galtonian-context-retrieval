@@ -1,0 +1,7252 @@
+[
+  {
+    "example_id": "5a7a06935542990198eaf050",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_7",
+        "score": 20.646990392457422,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_1",
+        "score": 20.646990392457422,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_5",
+        "score": 18.679228989998716,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_0",
+        "score": 12.209141905893667,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_9",
+        "score": 9.595326255251818,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_2",
+        "score": 9.57209849570446,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_3",
+        "score": 9.534873803393268,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_1",
+        "score": 8.41998542185054,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_4",
+        "score": 8.310993204357551,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_6",
+        "score": 8.013135088722699,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_8",
+        "score": 7.869883777591851,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_0",
+        "score": 7.725850414892313,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_9",
+        "score": 7.539245669752574,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_8",
+        "score": 7.480590555608105,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_4",
+        "score": 6.776131072089861,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_6",
+        "score": 6.46455847292568,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_5",
+        "score": 6.23331255005296,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_2",
+        "score": 6.132352952073469,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_0",
+        "score": 6.106253549172117,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_6",
+        "score": 6.079460109844132,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a879ab05542996e4f30887e",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_6",
+        "score": 38.22672534313077,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_7",
+        "score": 24.40656994056921,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_0",
+        "score": 23.73142759172563,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_1",
+        "score": 23.377601714125966,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_2",
+        "score": 20.288736929039466,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_9",
+        "score": 20.225164749408908,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_5",
+        "score": 19.335815664481053,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_7",
+        "score": 18.681858378186377,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_0",
+        "score": 18.301385576996875,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_3",
+        "score": 18.215425355667954,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_7",
+        "score": 17.610165430123487,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_1",
+        "score": 17.30056137925498,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_3",
+        "score": 17.185769001800672,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_6",
+        "score": 17.107005408010973,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_2",
+        "score": 16.80705904994362,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_5",
+        "score": 16.657782143367037,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_4",
+        "score": 16.624815021776378,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_4",
+        "score": 16.56960037591476,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_8",
+        "score": 16.526157940999042,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_6",
+        "score": 16.49116348021135,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a8d7341554299441c6b9fe5",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_4",
+        "score": 32.26278579646794,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_1",
+        "score": 30.628162164031238,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_6",
+        "score": 29.74560407618736,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_2",
+        "score": 28.586275314615193,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_3",
+        "score": 25.68032610559655,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_0",
+        "score": 24.921495647882736,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_7",
+        "score": 24.49465125356578,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_9",
+        "score": 23.604735630611017,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_8",
+        "score": 20.708925029946933,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_5",
+        "score": 17.056104277200582,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_2",
+        "score": 15.692101165688662,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_7",
+        "score": 15.030287630303523,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_2",
+        "score": 14.985661984152198,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_7",
+        "score": 14.55877693583319,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_5",
+        "score": 14.416461527819186,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_0",
+        "score": 13.773920236976103,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_4",
+        "score": 13.49812594113753,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_0",
+        "score": 13.24749303001222,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_6",
+        "score": 13.224835264218335,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_9",
+        "score": 13.170680829315474,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a82171f5542990a1d231f4a",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_3",
+        "score": 13.829192589875692,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_4",
+        "score": 13.111742127774292,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_1",
+        "score": 12.83783280494248,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_7",
+        "score": 11.298006574160453,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_8",
+        "score": 11.038391316414206,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_4",
+        "score": 10.462014069791927,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 9.811113224580499,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_9",
+        "score": 9.155291809382538,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 8.54724568450984,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_0",
+        "score": 7.789528933902434,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_5",
+        "score": 7.448225368782516,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_7",
+        "score": 6.630435028649551,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_2",
+        "score": 6.139313124171588,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_2",
+        "score": 5.578842506080031,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_6",
+        "score": 5.419960865247839,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_2",
+        "score": 5.118746911342546,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_8",
+        "score": 5.077527652635428,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_0",
+        "score": 4.9687234772614595,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_9",
+        "score": 4.878548164499056,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_9",
+        "score": 4.874445738564438,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a84dd955542997b5ce3ff79",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_0",
+        "score": 28.27538800848923,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_3",
+        "score": 23.526061796210524,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_1",
+        "score": 20.156365206163585,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_7",
+        "score": 20.0078083889645,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_2",
+        "score": 19.945903923771986,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_6",
+        "score": 18.2870114267163,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_9",
+        "score": 16.63817025203382,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_8",
+        "score": 14.647452606799744,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_4",
+        "score": 13.889201139340535,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_3",
+        "score": 13.442281720634874,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_1",
+        "score": 12.29269225877609,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_9",
+        "score": 12.232642321170461,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_4",
+        "score": 11.714888514208875,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_3",
+        "score": 11.455663153496602,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_5",
+        "score": 11.40612812728352,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_2",
+        "score": 11.00250830950597,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_6",
+        "score": 10.784581442382423,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_4",
+        "score": 10.366048963566914,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_2",
+        "score": 10.326708090840189,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_2",
+        "score": 10.29798038268641,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a7e36045542991319bc9440",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_8",
+        "score": 30.270342779947896,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_5",
+        "score": 29.412838096767576,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_4",
+        "score": 29.329940232255947,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_3",
+        "score": 27.317991086543515,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_7",
+        "score": 26.014725683451456,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_9",
+        "score": 25.348954073848407,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_2",
+        "score": 22.98180465912444,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_6",
+        "score": 22.11552500362244,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_0",
+        "score": 20.42966933990495,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_1",
+        "score": 15.852833215795231,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_8",
+        "score": 12.211110239079385,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_9",
+        "score": 5.875774713110487,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_9",
+        "score": 5.382438252690282,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_9",
+        "score": 4.877214401294701,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_7",
+        "score": 4.676598577000979,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_0",
+        "score": 4.596846508798433,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_5",
+        "score": 4.573967397333764,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_9",
+        "score": 4.424572096397013,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_8",
+        "score": 4.125388707781235,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_8",
+        "score": 4.017024017732287,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5adf44985542993a75d2646d",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_4",
+        "score": 28.36989598560491,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_2",
+        "score": 27.646969911332384,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_9",
+        "score": 26.756341793332208,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_8",
+        "score": 25.38433516201133,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_5",
+        "score": 24.760181405534457,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_6",
+        "score": 24.593419066561225,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_7",
+        "score": 23.97249370429557,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_1",
+        "score": 19.90660426480986,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_6",
+        "score": 16.703361159564547,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_0",
+        "score": 16.487170207483608,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_3",
+        "score": 16.285151155465897,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_0",
+        "score": 14.046634194739715,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_0",
+        "score": 12.727371621862511,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_4",
+        "score": 11.830665557788492,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_9",
+        "score": 11.605812818098812,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_1",
+        "score": 11.241943565688878,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_2",
+        "score": 11.08646237046957,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_5",
+        "score": 10.95181498806068,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_9",
+        "score": 10.62555460763871,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 10.574978706887762,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a832c3455429954d2e2ec41",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_4",
+        "score": 114.40471776305073,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_8",
+        "score": 54.458985312669014,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_3",
+        "score": 47.673746286169106,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_9",
+        "score": 42.67689407759563,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_0",
+        "score": 39.1243726483303,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_0",
+        "score": 39.06402287272428,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_9",
+        "score": 39.04833526309838,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_7",
+        "score": 39.00085565109644,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 38.77348209350727,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_2",
+        "score": 38.464828929086224,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_5",
+        "score": 38.38650242374799,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 37.95007368796315,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_7",
+        "score": 37.697030358962635,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_6",
+        "score": 37.63268082607413,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_7",
+        "score": 37.223950381567775,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_4",
+        "score": 36.78945815542932,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_7",
+        "score": 36.768288449590074,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_6",
+        "score": 36.28249812007738,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_9",
+        "score": 36.220469698503976,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_3",
+        "score": 36.067164984217605,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a7d0db955429909bec76924",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_0",
+        "score": 27.808731757238558,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_6",
+        "score": 23.13157526217259,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_1",
+        "score": 20.94822985896642,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_2",
+        "score": 18.268188790879943,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_5",
+        "score": 17.55333026629447,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_4",
+        "score": 17.315929395809796,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_0",
+        "score": 17.250182242547268,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_9",
+        "score": 17.21897196405892,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_3",
+        "score": 16.75756810920483,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_7",
+        "score": 16.327939995935324,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_8",
+        "score": 15.734563931952554,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_1",
+        "score": 15.505079727505688,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_6",
+        "score": 15.260270430854842,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_8",
+        "score": 15.088623844557718,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 15.083438979668015,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_4",
+        "score": 14.905741648622104,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_9",
+        "score": 14.892549786736115,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_7",
+        "score": 14.813925862745501,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_1",
+        "score": 13.982067311893983,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_5",
+        "score": 13.948992621559377,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a89372855429951533612e6",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_6",
+        "score": 42.49069136365903,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_8",
+        "score": 40.080972435509615,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_7",
+        "score": 38.911984445597454,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_9",
+        "score": 38.911984445597454,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_4",
+        "score": 38.647705586140255,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_1",
+        "score": 35.32182746965835,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_5",
+        "score": 34.66691900523243,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_3",
+        "score": 32.88902295244448,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_2",
+        "score": 31.594423182613223,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_0",
+        "score": 29.015273444000183,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 22.491279697802614,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_8",
+        "score": 18.838289167816953,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_6",
+        "score": 18.745848422058824,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_5",
+        "score": 18.4786544447342,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_3",
+        "score": 18.339019529184377,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 17.824324499518273,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_6",
+        "score": 16.87178111015578,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_7",
+        "score": 16.654916085671275,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 16.598441581247137,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_1",
+        "score": 16.59474790619372,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5abd90545542996e802b47d7",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_6",
+        "score": 57.877283195893376,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_3",
+        "score": 29.158758958234223,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_0",
+        "score": 27.565572677132685,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_2",
+        "score": 25.511049606920352,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_7",
+        "score": 24.136979188986807,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_4",
+        "score": 23.524247534246314,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_9",
+        "score": 23.15853676243532,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_5",
+        "score": 20.252793611522534,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_8",
+        "score": 19.437304481087942,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd90545542996e802b47d7_doc_1",
+        "score": 18.802648548911826,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_1",
+        "score": 15.33921024618197,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_9",
+        "score": 8.589278220335942,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_3",
+        "score": 7.922669018276557,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_3",
+        "score": 7.684040060263246,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 7.603349427820054,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_7",
+        "score": 7.5277505563366685,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_7",
+        "score": 7.444492160074903,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_8",
+        "score": 7.333017160065532,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 7.323502065334055,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_4",
+        "score": 7.255688721011792,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5aba66c855429939ce03dcdb",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_4",
+        "score": 19.615759035364572,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_8",
+        "score": 12.757357394637163,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 12.629770506306246,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_9",
+        "score": 11.846618035702424,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_6",
+        "score": 7.321566893243476,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_4",
+        "score": 6.8148983651973305,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_9",
+        "score": 6.177223402287485,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 6.130497339581815,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_0",
+        "score": 5.825936984009548,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_3",
+        "score": 5.739595715143309,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 5.478214162966837,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_9",
+        "score": 4.874095345846419,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_9",
+        "score": 4.867387341486609,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_9",
+        "score": 4.808821410861539,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_3",
+        "score": 4.808821410861539,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_3",
+        "score": 4.800105362623762,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_7",
+        "score": 4.770705305557231,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_9",
+        "score": 4.673951102919338,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_6",
+        "score": 4.627180485208724,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_8",
+        "score": 4.5546795627375944,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a7722d655429966f1a36c99",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_8",
+        "score": 25.881382288632395,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_4",
+        "score": 16.596876416354363,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_6",
+        "score": 16.46412680384241,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_2",
+        "score": 16.229375887884533,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_9",
+        "score": 13.823504479242699,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_1",
+        "score": 13.5194904652312,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_0",
+        "score": 12.938978080189575,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_5",
+        "score": 12.718653085082781,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_7",
+        "score": 12.272394162647336,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_9",
+        "score": 11.180324505001956,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 10.80500947648966,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_3",
+        "score": 10.518424435571477,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_7",
+        "score": 10.326261671749695,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_8",
+        "score": 10.241873203547616,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_4",
+        "score": 10.175577898629617,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_1",
+        "score": 10.15185746882174,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_5",
+        "score": 9.92768729724375,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_1",
+        "score": 9.90375417236575,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_4",
+        "score": 9.853078745612041,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_2",
+        "score": 9.825846900712447,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ade025e5542997dc790711e",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_1",
+        "score": 36.974538122415275,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_6",
+        "score": 23.691742158866376,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_4",
+        "score": 20.715554026046167,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_9",
+        "score": 18.896754536173916,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_3",
+        "score": 17.41275308614516,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_7",
+        "score": 15.957842574157688,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_0",
+        "score": 14.137859755517088,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_8",
+        "score": 13.998258424463943,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_5",
+        "score": 11.366026299223511,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 10.49098613370174,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_2",
+        "score": 10.222592666348264,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_2",
+        "score": 10.055609478986549,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_0",
+        "score": 8.211119227746293,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_7",
+        "score": 7.732196546613095,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_7",
+        "score": 7.225605778849056,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_5",
+        "score": 7.186962390872045,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_2",
+        "score": 6.6845650132858285,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_3",
+        "score": 6.441659300632121,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_3",
+        "score": 6.313133133334696,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_1",
+        "score": 6.166210478441037,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ab381b155429969a97a816b",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_3",
+        "score": 26.00093308002667,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_8",
+        "score": 22.03417165384374,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_0",
+        "score": 18.957125024151384,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_1",
+        "score": 17.83641914008001,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_6",
+        "score": 15.83221837020218,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_2",
+        "score": 15.295524564420916,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_7",
+        "score": 13.413226157761866,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_9",
+        "score": 13.025709373253465,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_2",
+        "score": 12.625703485407133,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_7",
+        "score": 12.08667797618336,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_2",
+        "score": 10.797787670174266,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_7",
+        "score": 10.613341427414197,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_6",
+        "score": 10.562330671274562,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_0",
+        "score": 10.503015202746695,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_4",
+        "score": 10.43104547193114,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 10.163057342590022,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_3",
+        "score": 9.907295635246014,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_5",
+        "score": 9.809856462930183,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_5",
+        "score": 9.614731399166676,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_4",
+        "score": 9.375447744447229,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ae0d91e55429924de1b7198",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_1",
+        "score": 40.52496129077311,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_6",
+        "score": 39.88962051168209,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_3",
+        "score": 39.62708987337368,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_9",
+        "score": 33.76545196464596,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_2",
+        "score": 33.54677818733136,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_5",
+        "score": 31.869422036505714,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_8",
+        "score": 29.547941115275957,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_0",
+        "score": 29.15459181086083,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_4",
+        "score": 26.71794541042272,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_4",
+        "score": 25.16679928112245,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_8",
+        "score": 23.851920321928365,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_6",
+        "score": 23.493130476679667,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_8",
+        "score": 23.27960984049175,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_1",
+        "score": 22.229015475553094,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 21.912342638930973,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_9",
+        "score": 21.851765716727943,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_7",
+        "score": 21.75849914775663,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_7",
+        "score": 21.695840748773513,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_3",
+        "score": 20.11608146391299,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_7",
+        "score": 19.570147122772287,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ac2a5d455429921a00ab01b",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_9",
+        "score": 32.74720982826683,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_6",
+        "score": 32.70892179111709,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_0",
+        "score": 31.218640482270246,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_1",
+        "score": 31.046797680540806,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_5",
+        "score": 29.31547347467423,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_8",
+        "score": 28.884207664600538,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_2",
+        "score": 28.49879018783704,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_7",
+        "score": 28.14416365621393,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_4",
+        "score": 26.538733060018966,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_3",
+        "score": 26.13501986930269,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_8",
+        "score": 23.805186889447548,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_9",
+        "score": 22.2028722770128,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_7",
+        "score": 21.58374438262188,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_8",
+        "score": 21.43224764480357,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_2",
+        "score": 20.596180093093462,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_1",
+        "score": 20.57997844946584,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_0",
+        "score": 20.187224770368722,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 20.042135939957863,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 19.867666151613687,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_7",
+        "score": 19.789627133908876,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5adc1309554299438c868d3b",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_3",
+        "score": 48.38149218930436,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_2",
+        "score": 34.775957750845734,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_6",
+        "score": 34.06011950762954,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_4",
+        "score": 32.690886065262724,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_0",
+        "score": 32.21675166304478,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_8",
+        "score": 32.10759231269033,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_9",
+        "score": 31.74698008226931,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_5",
+        "score": 30.80528598557101,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_1",
+        "score": 28.392165724516474,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_5",
+        "score": 25.87379112488183,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_9",
+        "score": 24.902793703321244,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_4",
+        "score": 23.86240692183579,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_7",
+        "score": 22.75343863585244,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_6",
+        "score": 21.94438615207838,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_3",
+        "score": 21.487194473294995,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_0",
+        "score": 21.272292174775504,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_2",
+        "score": 21.2598981505557,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_6",
+        "score": 21.160372050502843,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_1",
+        "score": 20.013132294044453,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_7",
+        "score": 19.974472963974232,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a83168855429966c78a6b2e",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_1",
+        "score": 74.58967255710543,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_8",
+        "score": 69.48459532194454,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_9",
+        "score": 65.1115396099268,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_3",
+        "score": 63.83736589311413,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_5",
+        "score": 63.445073264269766,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_2",
+        "score": 59.459107195312264,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_7",
+        "score": 58.08955959358627,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_0",
+        "score": 57.78973271823517,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_4",
+        "score": 56.06955783715806,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_6",
+        "score": 47.263260525080035,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_8",
+        "score": 34.82912099515666,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_7",
+        "score": 34.00675210068145,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 32.86745322791589,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 30.792301563167385,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_9",
+        "score": 30.28976946053165,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_0",
+        "score": 30.16625654737149,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_4",
+        "score": 28.514309566360343,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_5",
+        "score": 27.87159531933498,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_5",
+        "score": 27.224799721527553,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_0",
+        "score": 27.00883501137892,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ab698885542995eadef002a",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_4",
+        "score": 55.112410019488436,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_3",
+        "score": 54.00285889167731,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_1",
+        "score": 31.23333681630529,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_0",
+        "score": 30.578750380930096,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_2",
+        "score": 29.028851637609584,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_6",
+        "score": 26.50370116108462,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_5",
+        "score": 23.325332490780333,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_9",
+        "score": 21.603643320879648,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_7",
+        "score": 20.525960548088662,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_6",
+        "score": 20.114448730425035,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_8",
+        "score": 19.325662271926234,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_9",
+        "score": 19.180779814527142,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_2",
+        "score": 17.410678160741625,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_5",
+        "score": 17.379456131596353,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_1",
+        "score": 16.691766898705744,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_3",
+        "score": 15.689615794723045,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_3",
+        "score": 15.172758449793161,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_0",
+        "score": 15.069711107852312,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_3",
+        "score": 13.533158785219346,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_8",
+        "score": 13.017193468056885,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ab345db55429969a97a8122",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_7",
+        "score": 20.17797700118205,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_1",
+        "score": 19.981008554370888,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_9",
+        "score": 19.00855102350905,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_2",
+        "score": 17.870523014624638,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_5",
+        "score": 16.32174988145536,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_9",
+        "score": 15.539944731003327,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_4",
+        "score": 15.407666615922752,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_4",
+        "score": 15.223662013668942,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_7",
+        "score": 15.166831311546208,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_1",
+        "score": 14.62613461829503,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_6",
+        "score": 14.625720864425341,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 14.533826740826711,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_2",
+        "score": 14.451668796478906,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_3",
+        "score": 14.402122237667074,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_2",
+        "score": 13.859581281667122,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_2",
+        "score": 13.508067596786145,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_8",
+        "score": 13.246403382214863,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_9",
+        "score": 13.134300192226307,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_9",
+        "score": 13.103530711434793,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_5",
+        "score": 13.058077853664347,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5adf732a5542993a75d264e9",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_4",
+        "score": 19.04291821110785,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_1",
+        "score": 12.373094246176684,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_8",
+        "score": 12.22355820063876,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_5",
+        "score": 11.795878045268857,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_3",
+        "score": 10.347690300635199,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_6",
+        "score": 9.192620920869555,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_2",
+        "score": 9.180094820224358,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_0",
+        "score": 8.716737245588787,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_9",
+        "score": 8.227865867903919,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_0",
+        "score": 8.001282791814349,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_7",
+        "score": 5.689788350945355,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_3",
+        "score": 5.471533682343146,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_6",
+        "score": 4.9555727190576775,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_7",
+        "score": 4.9555727190576775,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_0",
+        "score": 4.8609011251209955,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_2",
+        "score": 4.7212516621182825,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_8",
+        "score": 4.612867117390826,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_3",
+        "score": 4.276396986234448,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_2",
+        "score": 4.154569803525953,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_5",
+        "score": 4.09006540141139,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ac2a912554299218029dae8",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_8",
+        "score": 38.94665557473533,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_7",
+        "score": 38.563987885654335,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_3",
+        "score": 35.702722085828526,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_9",
+        "score": 34.01899519035693,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_0",
+        "score": 32.13092719284264,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_2",
+        "score": 28.787226918425983,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_6",
+        "score": 27.272962346426123,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_1",
+        "score": 23.84520721913151,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_5",
+        "score": 22.158760323445772,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_3",
+        "score": 20.133766643759085,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_0",
+        "score": 20.128727359135762,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_2",
+        "score": 19.145307928859577,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_5",
+        "score": 18.568953214270113,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 18.30760539302317,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_6",
+        "score": 18.280962842938692,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_6",
+        "score": 18.176183197843596,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_7",
+        "score": 17.74501001344599,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_6",
+        "score": 17.6230468728057,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_1",
+        "score": 17.293230676414826,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_9",
+        "score": 17.2457209627044,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a7272eb5542997f827839d7",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_2",
+        "score": 15.998910354210853,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_6",
+        "score": 15.751651095921408,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_5",
+        "score": 15.175657710214912,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_3",
+        "score": 14.418662399289177,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_0",
+        "score": 13.962835060580367,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_9",
+        "score": 13.575282605258753,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_6",
+        "score": 12.553810851062025,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_5",
+        "score": 12.228421660980915,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_1",
+        "score": 12.072963542561412,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_8",
+        "score": 11.442841695531502,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_0",
+        "score": 11.359884810181681,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_7",
+        "score": 11.229007828286342,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_7",
+        "score": 10.90198691526038,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_9",
+        "score": 10.893023956759887,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 10.655982768642836,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_5",
+        "score": 10.349090208343279,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 10.326154609582638,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_6",
+        "score": 9.965656144377856,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_9",
+        "score": 9.94083941134548,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_1",
+        "score": 9.859999925196249,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ac2c3545542990b17b1548b",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_9",
+        "score": 26.37327119248264,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_4",
+        "score": 21.838535082286533,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_8",
+        "score": 20.5879124904465,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_7",
+        "score": 19.98692085632449,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_0",
+        "score": 19.266379083888324,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_2",
+        "score": 17.973811380846648,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_0",
+        "score": 17.85334540968218,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 17.24765108630288,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_6",
+        "score": 15.705165098535364,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_6",
+        "score": 15.330254341232939,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_3",
+        "score": 14.892837414378302,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_1",
+        "score": 14.627114252186242,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_4",
+        "score": 14.605154044356306,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_7",
+        "score": 14.573714275638842,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_9",
+        "score": 14.458738862741622,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 14.445557054602794,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_0",
+        "score": 14.338534403244912,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_5",
+        "score": 14.226941639413614,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_6",
+        "score": 14.22101077088024,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_6",
+        "score": 14.176095555031338,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ae3b4d05542992f92d82349",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_6",
+        "score": 34.90050444696953,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_7",
+        "score": 33.916030743469825,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_9",
+        "score": 33.43908118123484,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_1",
+        "score": 30.98719367385941,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 29.686908578512174,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_1",
+        "score": 25.466476278170347,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_0",
+        "score": 25.4129305036234,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_7",
+        "score": 24.65402984490097,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_5",
+        "score": 24.28177278060539,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_0",
+        "score": 23.85466368687843,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_3",
+        "score": 22.968680510654618,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_1",
+        "score": 22.845709499630125,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_7",
+        "score": 22.78493527849227,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_9",
+        "score": 22.71035473008232,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_8",
+        "score": 22.172728456431958,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_6",
+        "score": 21.686300556302147,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_8",
+        "score": 21.33767963953538,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_9",
+        "score": 21.197608562672514,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_8",
+        "score": 20.996577202195134,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 20.965723218113855,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a76a401554299373536012b",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_2",
+        "score": 69.23925855797839,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_6",
+        "score": 36.90684392919088,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_1",
+        "score": 30.10561610933495,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_9",
+        "score": 29.224661927861717,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_5",
+        "score": 27.900965615873016,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_8",
+        "score": 27.033043951175554,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_7",
+        "score": 26.638078285406092,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_0",
+        "score": 25.91174261614442,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_0",
+        "score": 22.757916503694542,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_4",
+        "score": 22.420275667323182,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_1",
+        "score": 22.36032984506209,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_4",
+        "score": 22.125744374227512,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_7",
+        "score": 21.928797548056632,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_4",
+        "score": 20.95580032149628,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_9",
+        "score": 20.93373196804314,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_9",
+        "score": 20.93287880455864,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_3",
+        "score": 20.806592860132163,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_0",
+        "score": 20.69142455346946,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_1",
+        "score": 19.976988485920806,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_0",
+        "score": 19.95824914888627,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ae3918b5542994393b9e709",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_7",
+        "score": 27.29941634146713,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_0",
+        "score": 20.913891342659333,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_9",
+        "score": 17.538181104044305,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_5",
+        "score": 16.04763169726852,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_2",
+        "score": 14.41832835620983,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_6",
+        "score": 14.14487925636925,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_4",
+        "score": 13.537425986963179,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_8",
+        "score": 13.519165038790726,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_0",
+        "score": 12.120734165566512,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_3",
+        "score": 11.012629202544746,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_6",
+        "score": 10.936430974295725,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_5",
+        "score": 10.333767931517931,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_0",
+        "score": 9.853100452567562,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_5",
+        "score": 9.837084036674598,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_6",
+        "score": 9.757261081708133,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_7",
+        "score": 9.7419768374746,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_4",
+        "score": 9.712605497765821,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_4",
+        "score": 9.710191554874756,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_9",
+        "score": 9.700386208102207,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_7",
+        "score": 9.698629188002645,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a8efd3c55429918e830d179",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_2",
+        "score": 24.537063652294055,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_9",
+        "score": 18.22566663813513,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_6",
+        "score": 17.536548734291223,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_1",
+        "score": 15.690163823474686,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_4",
+        "score": 12.38563098460134,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_3",
+        "score": 12.006134009689614,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_7",
+        "score": 11.994085850971704,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_8",
+        "score": 11.985216934322395,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_1",
+        "score": 11.804812459626485,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_9",
+        "score": 10.70189457368712,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_6",
+        "score": 10.68472710783476,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_7",
+        "score": 10.21585000670916,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_3",
+        "score": 10.159479578498356,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_4",
+        "score": 10.09657542316017,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_2",
+        "score": 10.041972585488248,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_5",
+        "score": 9.368797351897983,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_2",
+        "score": 9.345587671327728,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_8",
+        "score": 9.320843202151037,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_3",
+        "score": 9.172211035372777,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_0",
+        "score": 9.115400231972618,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a8b63755542997f31a41cfe",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_1",
+        "score": 25.7539632726621,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_8",
+        "score": 24.277710904931105,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_9",
+        "score": 23.379572136060936,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_7",
+        "score": 20.89972947149959,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_2",
+        "score": 20.31135935529018,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_6",
+        "score": 19.824995681365177,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_3",
+        "score": 19.708949511026677,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_0",
+        "score": 18.81060155561324,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_5",
+        "score": 18.304046429991175,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_4",
+        "score": 15.322317160420349,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_4",
+        "score": 14.930262769306424,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_5",
+        "score": 11.035678396306466,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_7",
+        "score": 11.002592259629571,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_7",
+        "score": 10.333607023915885,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_6",
+        "score": 10.310345627230358,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a84dd955542997b5ce3ff79_doc_9",
+        "score": 10.191744617192846,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_0",
+        "score": 10.1249723459628,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_0",
+        "score": 9.924814958621539,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_5",
+        "score": 8.969326982403924,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_7",
+        "score": 8.5018691247984,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ac15df95542994d76dccded",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_4",
+        "score": 63.32238345867326,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_9",
+        "score": 47.81386632086735,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_8",
+        "score": 45.192536100287576,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_1",
+        "score": 37.12410996412254,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_5",
+        "score": 36.33204961279565,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_0",
+        "score": 35.79715121998017,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_2",
+        "score": 33.83546313750032,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_6",
+        "score": 30.84851269417504,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_3",
+        "score": 30.196418837463362,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac15df95542994d76dccded_doc_7",
+        "score": 28.74429596666097,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_2",
+        "score": 28.58799162105366,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_9",
+        "score": 27.813554055762655,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_1",
+        "score": 26.8212380438787,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_7",
+        "score": 25.99018857523047,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_6",
+        "score": 25.45667051363508,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_7",
+        "score": 25.218391388516213,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_5",
+        "score": 25.08664262622013,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_8",
+        "score": 24.46949436336956,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_9",
+        "score": 24.30976572587421,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_0",
+        "score": 23.967071189883452,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a7a02235542996c55b2dcd3",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_2",
+        "score": 14.003968119786315,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_7",
+        "score": 13.249643623948955,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_5",
+        "score": 12.045623986562845,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_0",
+        "score": 11.47559486622005,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_8",
+        "score": 10.407540905444451,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_9",
+        "score": 10.357391731884203,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_3",
+        "score": 8.138051075094998,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_4",
+        "score": 8.12254140006201,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_6",
+        "score": 7.804011123162187,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_7",
+        "score": 7.248381749291664,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_7",
+        "score": 6.88527839296782,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_8",
+        "score": 5.599283210872749,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_3",
+        "score": 5.562615483854433,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_9",
+        "score": 5.524894971333295,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_7",
+        "score": 5.405363777271917,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_1",
+        "score": 5.161927515238547,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 4.988804394248455,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_1",
+        "score": 4.976287181540251,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_7",
+        "score": 4.974956518428478,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_4",
+        "score": 4.956669046850747,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ac061ab554299294b218fac",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_1",
+        "score": 12.88282331520622,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_7",
+        "score": 12.88282331520622,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_6",
+        "score": 12.822257775001741,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_2",
+        "score": 12.559045789266353,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_4",
+        "score": 11.369461593897173,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_9",
+        "score": 9.397263590314129,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_3",
+        "score": 9.176494682860769,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_4",
+        "score": 8.931684981155652,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_3",
+        "score": 8.015083088145937,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_9",
+        "score": 7.703418251570746,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_4",
+        "score": 7.5619453455297645,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_6",
+        "score": 7.301923525585104,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_7",
+        "score": 7.271283025808882,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_5",
+        "score": 7.187436320489858,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_0",
+        "score": 7.13372984506265,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_9",
+        "score": 7.077980244245519,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_4",
+        "score": 6.51550025078103,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_6",
+        "score": 6.431195043001481,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_1",
+        "score": 6.020431146324766,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_7",
+        "score": 6.00374354035913,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ab5a2f85542997d4ad1f197",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_8",
+        "score": 20.150699684197647,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_2",
+        "score": 16.03857325368955,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_9",
+        "score": 15.299499503347784,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_7",
+        "score": 15.127944239213697,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_4",
+        "score": 14.501868801643868,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_1",
+        "score": 14.471699718695117,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_3",
+        "score": 11.666546231522927,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_0",
+        "score": 11.349548548381604,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_5",
+        "score": 10.608053579395598,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_1",
+        "score": 10.590219118572097,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_5",
+        "score": 9.850683747817813,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_4",
+        "score": 9.680225270559697,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 9.535184506197483,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 9.299007312145337,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 9.194491134162172,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_7",
+        "score": 8.89861777623104,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_5",
+        "score": 8.889504079502542,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_5",
+        "score": 8.58668431180248,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_4",
+        "score": 8.521444685237567,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a02235542996c55b2dcd3_doc_9",
+        "score": 8.226976386939052,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5abd7ca05542993062266cab",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_0",
+        "score": 18.477447840391783,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_7",
+        "score": 17.559578268546588,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_5",
+        "score": 16.595648531616867,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_2",
+        "score": 16.51364153634506,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_9",
+        "score": 15.266417491300725,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_6",
+        "score": 14.73347030751275,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_4",
+        "score": 13.601512989263666,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_3",
+        "score": 11.680380542072234,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_6",
+        "score": 11.27013467915916,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_5",
+        "score": 11.084358664864553,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_0",
+        "score": 9.559065743027507,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_8",
+        "score": 9.239364308543204,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_1",
+        "score": 9.234590672435408,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_3",
+        "score": 8.867387562115667,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_3",
+        "score": 8.637255504042594,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_0",
+        "score": 8.544963561763037,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_6",
+        "score": 8.15889588128217,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_8",
+        "score": 8.146359471798005,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_2",
+        "score": 8.031702105573206,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_1",
+        "score": 7.934600185416507,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a8ce5c7554299441c6b9f64",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_1",
+        "score": 32.13893581448334,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_8",
+        "score": 32.04043271901859,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_7",
+        "score": 22.73405029232365,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_3",
+        "score": 19.880141195887347,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_0",
+        "score": 19.71938887230872,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_9",
+        "score": 19.488795799961167,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_6",
+        "score": 18.816049945635477,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_2",
+        "score": 17.564750634026815,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_4",
+        "score": 16.710785501469346,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_5",
+        "score": 16.672875624160813,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_0",
+        "score": 10.11294764133156,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_1",
+        "score": 10.096728010907668,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_1",
+        "score": 9.978326367012325,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_7",
+        "score": 9.568283519600785,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_9",
+        "score": 9.514572547313058,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_1",
+        "score": 9.500591823413929,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_4",
+        "score": 8.242278259124024,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_6",
+        "score": 7.915275195847157,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_5",
+        "score": 7.6652099524323365,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_6",
+        "score": 7.570018171289145,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a81ff1d554299676cceb1c3",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_7",
+        "score": 52.86552364205819,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_2",
+        "score": 35.68921198610373,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_4",
+        "score": 31.51158833882124,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_8",
+        "score": 26.015355852925353,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_5",
+        "score": 25.148273336144314,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_1",
+        "score": 24.51897642204673,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_9",
+        "score": 21.531589944261253,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_0",
+        "score": 19.704831272879222,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_9",
+        "score": 18.40626758543987,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_6",
+        "score": 18.114072850595285,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_3",
+        "score": 14.506915839600683,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_9",
+        "score": 14.070911133491954,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_7",
+        "score": 13.965006789499895,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_1",
+        "score": 13.80213947126736,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_0",
+        "score": 13.200377280935554,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 12.791651775449022,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_3",
+        "score": 12.545156954223856,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_1",
+        "score": 12.476428993261594,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_6",
+        "score": 12.272281282146336,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_5",
+        "score": 12.025666218966542,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ae732685542991e8301cbc3",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_7",
+        "score": 40.886959471182934,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_8",
+        "score": 27.264035278914836,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_1",
+        "score": 23.50695363443751,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_3",
+        "score": 23.158839667104132,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_3",
+        "score": 22.38063911026659,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_4",
+        "score": 20.67795823766474,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_6",
+        "score": 19.577620437446104,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_5",
+        "score": 19.57467683635102,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_2",
+        "score": 17.13736528397752,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_0",
+        "score": 16.485644902640864,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_9",
+        "score": 15.622757721730485,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_5",
+        "score": 15.570180116184773,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_3",
+        "score": 13.309769231857842,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_8",
+        "score": 12.931389254303046,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_1",
+        "score": 12.742173572598228,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_9",
+        "score": 12.297207307836006,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_8",
+        "score": 11.676715168037429,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_9",
+        "score": 11.291959976664366,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_4",
+        "score": 10.652404390820427,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_6",
+        "score": 10.632784975297948,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a8a2ebc5542996c9b8d5e33",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_1",
+        "score": 196.74664777657838,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_6",
+        "score": 107.36454881079493,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_5",
+        "score": 83.15811764049946,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_3",
+        "score": 78.0247146158256,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_2",
+        "score": 74.90683353776699,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_7",
+        "score": 73.84917897013337,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_8",
+        "score": 70.92727193169807,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_0",
+        "score": 69.55175817836654,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_2",
+        "score": 50.16404374632222,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_4",
+        "score": 48.1096452557174,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_6",
+        "score": 45.612115103204175,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_9",
+        "score": 45.39983881630143,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_7",
+        "score": 45.39983881630143,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_6",
+        "score": 44.43726575454925,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_4",
+        "score": 43.99759545471775,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_9",
+        "score": 43.978335557297946,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_7",
+        "score": 43.850461735526146,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_3",
+        "score": 43.3566130866012,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a06935542990198eaf050_doc_0",
+        "score": 43.2830683347833,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_0",
+        "score": 43.05643216380627,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5add28c85542992ae4cec4be",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_5",
+        "score": 123.58984398706744,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_7",
+        "score": 101.20494631201242,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_4",
+        "score": 87.60678521409676,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_1",
+        "score": 83.59406168909337,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_0",
+        "score": 81.23589936778316,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_9",
+        "score": 80.41784250543134,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_3",
+        "score": 76.47303521158551,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_8",
+        "score": 75.00783694659391,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_6",
+        "score": 72.40618419603786,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5add28c85542992ae4cec4be_doc_2",
+        "score": 71.69607869124748,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_5",
+        "score": 36.68189858955315,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8a2ebc5542996c9b8d5e33_doc_2",
+        "score": 33.41881029695874,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_6",
+        "score": 31.90550756712545,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_9",
+        "score": 31.225364428688607,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_3",
+        "score": 30.990663638474356,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_3",
+        "score": 29.754957055905987,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_1",
+        "score": 29.5859796217903,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_9",
+        "score": 29.472454712674516,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_5",
+        "score": 29.374306878610415,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_6",
+        "score": 29.25635701208853,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a7d90195542991319bc93cf",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_7",
+        "score": 42.60926246102989,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_4",
+        "score": 39.21420834659201,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_0",
+        "score": 37.62618079849199,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_3",
+        "score": 36.82733036372494,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_5",
+        "score": 34.14362739493934,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_8",
+        "score": 32.37446552850683,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_2",
+        "score": 30.772286289151417,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_6",
+        "score": 27.6267572816624,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_9",
+        "score": 26.876032502354334,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_1",
+        "score": 21.15698687908569,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_0",
+        "score": 17.6992288324558,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_0",
+        "score": 17.06683066322741,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_3",
+        "score": 15.762414177783732,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_9",
+        "score": 15.07521583660626,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 14.418162786450802,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_7",
+        "score": 14.214091860713433,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_1",
+        "score": 13.596851594032472,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_4",
+        "score": 13.581476015911084,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_6",
+        "score": 13.383270075251199,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_2",
+        "score": 13.353354201440398,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5abe3f9455429976d4830aaa",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_7",
+        "score": 62.123785533887386,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_8",
+        "score": 61.747063982010495,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_2",
+        "score": 53.41037798482441,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_9",
+        "score": 53.305952217782064,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_1",
+        "score": 51.86816419439233,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_6",
+        "score": 51.67102179777841,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_4",
+        "score": 47.16435128784874,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_3",
+        "score": 42.72360542299886,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_5",
+        "score": 39.76745468975744,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abe3f9455429976d4830aaa_doc_0",
+        "score": 38.95238787344695,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_6",
+        "score": 35.862188480294066,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_0",
+        "score": 32.88356529537196,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_5",
+        "score": 31.561165042137564,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd7ca05542993062266cab_doc_8",
+        "score": 30.83420659645438,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_5",
+        "score": 30.63827033945793,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_1",
+        "score": 30.503750523171917,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_0",
+        "score": 30.262629919153518,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_2",
+        "score": 30.07549736334999,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab381b155429969a97a816b_doc_6",
+        "score": 29.728382523603045,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_4",
+        "score": 29.59017825701259,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5abee5e25542994516f45473",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_7",
+        "score": 31.93977123792596,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_1",
+        "score": 30.78086302839675,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_2",
+        "score": 25.526971418000162,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 23.857063736745708,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 22.04305321108919,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_9",
+        "score": 20.576623280905004,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_0",
+        "score": 20.32530193352679,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_6",
+        "score": 20.319114496059584,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_4",
+        "score": 18.307701846557226,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_5",
+        "score": 18.217377092487624,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_5",
+        "score": 17.96015814741214,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_9",
+        "score": 17.4287243660085,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_9",
+        "score": 16.916569289686663,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8d7341554299441c6b9fe5_doc_3",
+        "score": 16.705126478449976,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_0",
+        "score": 16.3448044517759,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_2",
+        "score": 16.204004987486236,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_3",
+        "score": 15.963008379913733,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_8",
+        "score": 15.955832719479044,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_5",
+        "score": 15.648971029502508,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_3",
+        "score": 15.631064133245431,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ae78ec5554299540e5a5605",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_2",
+        "score": 29.79222023527861,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_4",
+        "score": 24.004997515345256,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_9",
+        "score": 23.914037431329643,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_3",
+        "score": 19.892461942657164,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_0",
+        "score": 19.34316209932415,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_1",
+        "score": 19.189339469231548,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8ce5c7554299441c6b9f64_doc_3",
+        "score": 18.32615183761273,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_9",
+        "score": 18.156429864635502,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_0",
+        "score": 18.142054748614687,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_6",
+        "score": 17.266789832768932,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_1",
+        "score": 17.166003768314752,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8b63755542997f31a41cfe_doc_0",
+        "score": 16.694410765432846,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_2",
+        "score": 16.65323964381401,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_6",
+        "score": 16.635833162429858,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_7",
+        "score": 16.540884422073496,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 16.412264505902428,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_8",
+        "score": 16.306584919059183,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 16.171407495374876,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_5",
+        "score": 16.02676381265188,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf44985542993a75d2646d_doc_8",
+        "score": 15.98046510769047,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a760a5f554299109176e629",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_8",
+        "score": 37.54056312539805,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_5",
+        "score": 32.67700707344016,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_9",
+        "score": 30.646624304207748,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_7",
+        "score": 29.990128229060645,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_0",
+        "score": 29.84271597737992,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_6",
+        "score": 29.669956955530942,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 26.5097483030365,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_4",
+        "score": 23.774623354635246,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_4",
+        "score": 23.142036773846513,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_9",
+        "score": 22.098500163934943,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_2",
+        "score": 21.032233238405137,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_3",
+        "score": 20.841608949661097,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7272eb5542997f827839d7_doc_6",
+        "score": 20.6660557951841,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_3",
+        "score": 20.63482489152751,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_5",
+        "score": 20.317724362923986,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a912554299218029dae8_doc_3",
+        "score": 20.253126299108477,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_1",
+        "score": 19.980392081777282,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_2",
+        "score": 19.793043252857174,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a83168855429966c78a6b2e_doc_8",
+        "score": 19.673509630957348,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_8",
+        "score": 19.10324854938092,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a7a52745542996c55b2dd4f",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_3",
+        "score": 18.546078062020047,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_0",
+        "score": 11.47559486622005,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_7",
+        "score": 11.01429184397924,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_1",
+        "score": 9.031246440253518,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_4",
+        "score": 8.993402659193336,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_5",
+        "score": 8.475175575871505,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_6",
+        "score": 7.618748495126237,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_0",
+        "score": 7.188371387740072,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_2",
+        "score": 6.975254365647473,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_8",
+        "score": 6.909359974861362,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_7",
+        "score": 6.88527839296782,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a879ab05542996e4f30887e_doc_5",
+        "score": 5.884004939261786,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_8",
+        "score": 5.599283210872749,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_3",
+        "score": 5.562615483854433,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7a52745542996c55b2dd4f_doc_9",
+        "score": 5.557303605738141,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_9",
+        "score": 5.524894971333295,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adf732a5542993a75d264e9_doc_7",
+        "score": 5.405363777271917,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 4.988804394248455,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a82171f5542990a1d231f4a_doc_7",
+        "score": 4.974956518428478,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_7",
+        "score": 4.940663368473542,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ac1f7f355429964131be2ae",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_4",
+        "score": 25.36653850138322,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_9",
+        "score": 21.643933212047372,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_2",
+        "score": 15.506886012560175,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_5",
+        "score": 14.689615826699963,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_0",
+        "score": 14.531534293441341,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_3",
+        "score": 14.451978347474107,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_2",
+        "score": 13.53092883718697,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_8",
+        "score": 13.437739629631393,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_5",
+        "score": 13.427071241697758,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7e36045542991319bc9440_doc_3",
+        "score": 13.389233298746355,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_6",
+        "score": 13.266195304553612,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_4",
+        "score": 12.904791968283272,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_3",
+        "score": 12.873568468471037,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_7",
+        "score": 12.594359744947372,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_9",
+        "score": 12.503243368897461,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_5",
+        "score": 12.223971690865048,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_0",
+        "score": 12.175438033722942,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae78ec5554299540e5a5605_doc_1",
+        "score": 12.090009487028984,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_8",
+        "score": 12.019125915085068,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab698885542995eadef002a_doc_8",
+        "score": 11.310823299202353,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5a74248855429929fddd83e5",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_9",
+        "score": 56.68440306247892,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_8",
+        "score": 22.966870268578877,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_7",
+        "score": 20.98560356686575,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5adc1309554299438c868d3b_doc_5",
+        "score": 16.723315397514785,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_0",
+        "score": 16.562630175660534,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_9",
+        "score": 16.42515060304573,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_4",
+        "score": 16.193752035387018,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_4",
+        "score": 15.857386639471102,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a81ff1d554299676cceb1c3_doc_4",
+        "score": 15.417966237489468,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a832c3455429954d2e2ec41_doc_9",
+        "score": 15.248695960413244,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a8efd3c55429918e830d179_doc_1",
+        "score": 15.101861610211238,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2c3545542990b17b1548b_doc_1",
+        "score": 15.05115704300475,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac061ab554299294b218fac_doc_4",
+        "score": 15.009024726058263,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a89372855429951533612e6_doc_6",
+        "score": 14.87398776644618,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae732685542991e8301cbc3_doc_3",
+        "score": 14.748566698830047,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ade025e5542997dc790711e_doc_4",
+        "score": 14.540454572678184,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_0",
+        "score": 14.369418132621941,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_2",
+        "score": 14.234475972117828,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac1f7f355429964131be2ae_doc_2",
+        "score": 14.13522432627614,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac2a5d455429921a00ab01b_doc_1",
+        "score": 14.008670165563583,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5abd04f15542996e802b467e",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_9",
+        "score": 14.370273539846439,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_1",
+        "score": 13.613909298403634,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_0",
+        "score": 12.539599295959196,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_7",
+        "score": 12.299284010969616,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_5",
+        "score": 12.227303037511488,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_2",
+        "score": 11.175604403108908,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_6",
+        "score": 11.094715068394523,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_9",
+        "score": 10.240760649104018,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_3",
+        "score": 9.707074725749006,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_4",
+        "score": 9.680225270559697,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_6",
+        "score": 9.535184506197483,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_8",
+        "score": 8.942479578633769,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3b4d05542992f92d82349_doc_4",
+        "score": 8.942471286678776,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abd04f15542996e802b467e_doc_8",
+        "score": 8.481384650972895,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_6",
+        "score": 8.476695985464888,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_1",
+        "score": 8.28079697217862,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5abee5e25542994516f45473_doc_7",
+        "score": 8.150677533189024,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5aba66c855429939ce03dcdb_doc_3",
+        "score": 7.069436640594981,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_7",
+        "score": 6.59094635124006,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_1",
+        "score": 6.345102557072405,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  },
+  {
+    "example_id": "5ac3ad225542995ef918c1da",
+    "retrieved": [
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_8",
+        "score": 19.44488287679946,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_3",
+        "score": 17.8420501998854,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_0",
+        "score": 15.831402117114342,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_7",
+        "score": 11.267942141311833,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_6",
+        "score": 10.920232778528613,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_9",
+        "score": 10.580333164073515,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_1",
+        "score": 10.450409711720804,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ac3ad225542995ef918c1da_doc_5",
+        "score": 10.135070302428163,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae0d91e55429924de1b7198_doc_3",
+        "score": 9.615408982765432,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a76a401554299373536012b_doc_1",
+        "score": 8.354624246895975,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a74248855429929fddd83e5_doc_4",
+        "score": 8.289231223111349,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_8",
+        "score": 8.243926041654975,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_9",
+        "score": 8.191041910456335,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab5a2f85542997d4ad1f197_doc_7",
+        "score": 8.173247772159739,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ae3918b5542994393b9e709_doc_7",
+        "score": 8.041393544451502,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a760a5f554299109176e629_doc_0",
+        "score": 8.017207246398428,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d0db955429909bec76924_doc_1",
+        "score": 7.889843129487353,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5ab345db55429969a97a8122_doc_0",
+        "score": 7.8512073543628755,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7d90195542991319bc93cf_doc_5",
+        "score": 7.810234365112308,
+        "metadata": {
+          "source": "bm25"
+        }
+      },
+      {
+        "doc_id": "hotpot_5a7722d655429966f1a36c99_doc_8",
+        "score": 7.753635308276869,
+        "metadata": {
+          "source": "bm25"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+dataset:
+  path: data/hotpot_sample.jsonl
+  batch_size: 8
+  top_k: 30
+
+retrievers:
+  - name: bm25_baseline
+    type: bm25
+    params:
+      k1: 1.2
+      b: 0.75
+  - name: dense_candidate
+    type: dense
+    params:
+      doc_embeddings: embeddings/hotpot_docs.npy
+      doc_ids: embeddings/hotpot_doc_ids.txt
+  - name: hybrid_mix
+    type: hybrid
+    params:
+      components:
+        - {name: bm25_baseline, type: bm25}
+        - {name: dense_candidate, type: dense, params: {doc_embeddings: embeddings/hotpot_docs.npy, doc_ids: embeddings/hotpot_doc_ids.txt}}
+      weights: [0.6, 0.4]
+
+metrics:
+  ks: [5, 10, 20, 30]
+
+output_dir: phase3/results/hotpot_smoke

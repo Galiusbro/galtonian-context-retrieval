@@ -1,0 +1,832 @@
+{
+  "scenarios": {
+    "simple_graph": {
+      "thresholds": {
+        "-0.50": {
+          "context_mean": 960.0,
+          "context_std": 0.0,
+          "recall_mean": 1.0,
+          "recall_std": 0.0,
+          "precision_mean": 0.125,
+          "precision_std": 0.0
+        },
+        "-0.25": {
+          "context_mean": 120.0,
+          "context_std": 0.0,
+          "recall_mean": 1.0,
+          "recall_std": 0.0,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        },
+        "0.00": {
+          "context_mean": 120.0,
+          "context_std": 0.0,
+          "recall_mean": 1.0,
+          "recall_std": 0.0,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        },
+        "0.25": {
+          "context_mean": 120.0,
+          "context_std": 0.0,
+          "recall_mean": 1.0,
+          "recall_std": 0.0,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        },
+        "0.50": {
+          "context_mean": 120.0,
+          "context_std": 0.0,
+          "recall_mean": 1.0,
+          "recall_std": 0.0,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        },
+        "0.75": {
+          "context_mean": 120.0,
+          "context_std": 0.0,
+          "recall_mean": 1.0,
+          "recall_std": 0.0,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        },
+        "1.00": {
+          "context_mean": 120.0,
+          "context_std": 0.0,
+          "recall_mean": 1.0,
+          "recall_std": 0.0,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        },
+        "1.25": {
+          "context_mean": 119.2,
+          "context_std": 1.16619037896906,
+          "recall_mean": 0.9933333333333334,
+          "recall_std": 0.009718253158075509,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        },
+        "1.50": {
+          "context_mean": 100.6,
+          "context_std": 5.0039984012787215,
+          "recall_mean": 0.8383333333333333,
+          "recall_std": 0.04169998667732269,
+          "precision_mean": 1.0,
+          "precision_std": 0.0
+        }
+      },
+      "runs": [
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.18452017920034458,
+          "qq_r2": 0.7823808925566713,
+          "skewness": 2.080148471572392,
+          "kurtosis": 5.772656047087377,
+          "mean": 67.1875,
+          "std": 194.24890135360695,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 960,
+              "recall": 1.0,
+              "precision": 0.125
+            },
+            {
+              "k": -0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.5,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.75,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.5,
+              "context_size": 103,
+              "recall": 0.8583333333333333,
+              "precision": 1.0
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.16466736594564046,
+          "qq_r2": 0.804215839029201,
+          "skewness": 1.965006553786999,
+          "kurtosis": 4.750319573098011,
+          "mean": 67.1875,
+          "std": 195.84840079446653,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 960,
+              "recall": 1.0,
+              "precision": 0.125
+            },
+            {
+              "k": -0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.5,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.75,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.25,
+              "context_size": 117,
+              "recall": 0.975,
+              "precision": 1.0
+            },
+            {
+              "k": 1.5,
+              "context_size": 95,
+              "recall": 0.7916666666666666,
+              "precision": 1.0
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.18645919955273005,
+          "qq_r2": 0.7972916528107444,
+          "skewness": 1.9561372138651094,
+          "kurtosis": 4.917928846688931,
+          "mean": 67.1875,
+          "std": 194.605252825003,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 960,
+              "recall": 1.0,
+              "precision": 0.125
+            },
+            {
+              "k": -0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.5,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.75,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.25,
+              "context_size": 119,
+              "recall": 0.9916666666666667,
+              "precision": 1.0
+            },
+            {
+              "k": 1.5,
+              "context_size": 102,
+              "recall": 0.85,
+              "precision": 1.0
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.14864577449104238,
+          "qq_r2": 0.8672128745586188,
+          "skewness": 1.3095375175443982,
+          "kurtosis": 1.3025617201891606,
+          "mean": 67.1875,
+          "std": 190.09290012276455,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 960,
+              "recall": 1.0,
+              "precision": 0.125
+            },
+            {
+              "k": -0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.5,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.75,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.5,
+              "context_size": 108,
+              "recall": 0.9,
+              "precision": 1.0
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.19072957840972227,
+          "qq_r2": 0.8167819811562801,
+          "skewness": 1.6303668945397551,
+          "kurtosis": 2.5264176503271907,
+          "mean": 67.1875,
+          "std": 195.30706659109052,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 960,
+              "recall": 1.0,
+              "precision": 0.125
+            },
+            {
+              "k": -0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.5,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 0.75,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.0,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.25,
+              "context_size": 120,
+              "recall": 1.0,
+              "precision": 1.0
+            },
+            {
+              "k": 1.5,
+              "context_size": 95,
+              "recall": 0.7916666666666666,
+              "precision": 1.0
+            }
+          ]
+        }
+      ],
+      "size_ratio_k0_to_k05": 1.0,
+      "recall_drop_k0_to_k05": 0.0
+    },
+    "complex_graph": {
+      "thresholds": {
+        "-0.50": {
+          "context_mean": 842.8,
+          "context_std": 10.342146779078316,
+          "recall_mean": 0.9912500000000002,
+          "recall_std": 0.006373774391990993,
+          "precision_mean": 0.1882133418331547,
+          "precision_std": 0.002810290338055913
+        },
+        "-0.25": {
+          "context_mean": 656.2,
+          "context_std": 17.474552927042225,
+          "recall_mean": 0.9675,
+          "recall_std": 0.01499999999999998,
+          "precision_mean": 0.23599612729429237,
+          "precision_std": 0.004173437784423202
+        },
+        "0.00": {
+          "context_mean": 489.8,
+          "context_std": 13.746272221951665,
+          "recall_mean": 0.925,
+          "recall_std": 0.02877716108305335,
+          "precision_mean": 0.3024481896755655,
+          "precision_std": 0.013601559524115667
+        },
+        "0.25": {
+          "context_mean": 369.6,
+          "context_std": 15.460918472070151,
+          "recall_mean": 0.85,
+          "recall_std": 0.011858541225631415,
+          "precision_mean": 0.3688197810694966,
+          "precision_std": 0.02053661939814143
+        },
+        "0.50": {
+          "context_mean": 281.2,
+          "context_std": 16.054905792311583,
+          "recall_mean": 0.7237500000000001,
+          "recall_std": 0.043910420175625735,
+          "precision_mean": 0.4132290545732623,
+          "precision_std": 0.03597681128793908
+        },
+        "0.75": {
+          "context_mean": 207.8,
+          "context_std": 13.407460609675494,
+          "recall_mean": 0.5974999999999999,
+          "recall_std": 0.02783882181415009,
+          "precision_mean": 0.46264494074005535,
+          "precision_std": 0.04497167212327243
+        },
+        "1.00": {
+          "context_mean": 156.0,
+          "context_std": 11.966620241321273,
+          "recall_mean": 0.4774999999999999,
+          "recall_std": 0.04358898943540671,
+          "precision_mean": 0.49387286822092735,
+          "precision_std": 0.06861818049849494
+        },
+        "1.25": {
+          "context_mean": 117.4,
+          "context_std": 5.4626001134990645,
+          "recall_mean": 0.39125,
+          "recall_std": 0.03964687881788427,
+          "precision_mean": 0.535908587575858,
+          "precision_std": 0.0720667459203489
+        },
+        "1.50": {
+          "context_mean": 84.6,
+          "context_std": 4.454211490264018,
+          "recall_mean": 0.305,
+          "recall_std": 0.033166247903554005,
+          "precision_mean": 0.5788450318902066,
+          "precision_std": 0.0718376742722511
+        }
+      },
+      "runs": [
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.13244054804758754,
+          "qq_r2": 0.8459015543260159,
+          "skewness": 2.140401042418617,
+          "kurtosis": 8.50564287322702,
+          "mean": 50.390625,
+          "std": 20.94305313485536,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 851,
+              "recall": 0.9875,
+              "precision": 0.18566392479435959
+            },
+            {
+              "k": -0.25,
+              "context_size": 628,
+              "recall": 0.95625,
+              "precision": 0.24363057324840764
+            },
+            {
+              "k": 0.0,
+              "context_size": 480,
+              "recall": 0.9125,
+              "precision": 0.30416666666666664
+            },
+            {
+              "k": 0.25,
+              "context_size": 381,
+              "recall": 0.85,
+              "precision": 0.3569553805774278
+            },
+            {
+              "k": 0.5,
+              "context_size": 306,
+              "recall": 0.74375,
+              "precision": 0.3888888888888889
+            },
+            {
+              "k": 0.75,
+              "context_size": 226,
+              "recall": 0.61875,
+              "precision": 0.43805309734513276
+            },
+            {
+              "k": 1.0,
+              "context_size": 171,
+              "recall": 0.50625,
+              "precision": 0.47368421052631576
+            },
+            {
+              "k": 1.25,
+              "context_size": 119,
+              "recall": 0.3625,
+              "precision": 0.48739495798319327
+            },
+            {
+              "k": 1.5,
+              "context_size": 85,
+              "recall": 0.26875,
+              "precision": 0.5058823529411764
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.1408339403190625,
+          "qq_r2": 0.7715141140788062,
+          "skewness": 3.210478611257179,
+          "kurtosis": 21.01724799227324,
+          "mean": 50.390625,
+          "std": 22.636887200085063,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 842,
+              "recall": 0.99375,
+              "precision": 0.18883610451306412
+            },
+            {
+              "k": -0.25,
+              "context_size": 662,
+              "recall": 0.98125,
+              "precision": 0.23716012084592145
+            },
+            {
+              "k": 0.0,
+              "context_size": 478,
+              "recall": 0.94375,
+              "precision": 0.3158995815899582
+            },
+            {
+              "k": 0.25,
+              "context_size": 345,
+              "recall": 0.86875,
+              "precision": 0.4028985507246377
+            },
+            {
+              "k": 0.5,
+              "context_size": 267,
+              "recall": 0.79375,
+              "precision": 0.4756554307116105
+            },
+            {
+              "k": 0.75,
+              "context_size": 187,
+              "recall": 0.63125,
+              "precision": 0.5401069518716578
+            },
+            {
+              "k": 1.0,
+              "context_size": 144,
+              "recall": 0.54375,
+              "precision": 0.6041666666666666
+            },
+            {
+              "k": 1.25,
+              "context_size": 114,
+              "recall": 0.4625,
+              "precision": 0.6491228070175439
+            },
+            {
+              "k": 1.5,
+              "context_size": 77,
+              "recall": 0.31875,
+              "precision": 0.6623376623376623
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.12215734255786015,
+          "qq_r2": 0.8391198475608063,
+          "skewness": 2.3409778390062517,
+          "kurtosis": 11.2648995536284,
+          "mean": 50.390625,
+          "std": 21.254240156010635,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 836,
+              "recall": 0.98125,
+              "precision": 0.18779904306220097
+            },
+            {
+              "k": -0.25,
+              "context_size": 645,
+              "recall": 0.94375,
+              "precision": 0.23410852713178296
+            },
+            {
+              "k": 0.0,
+              "context_size": 504,
+              "recall": 0.875,
+              "precision": 0.2777777777777778
+            },
+            {
+              "k": 0.25,
+              "context_size": 390,
+              "recall": 0.83125,
+              "precision": 0.34102564102564104
+            },
+            {
+              "k": 0.5,
+              "context_size": 283,
+              "recall": 0.6625,
+              "precision": 0.3745583038869258
+            },
+            {
+              "k": 0.75,
+              "context_size": 218,
+              "recall": 0.55,
+              "precision": 0.4036697247706422
+            },
+            {
+              "k": 1.0,
+              "context_size": 169,
+              "recall": 0.41875,
+              "precision": 0.39644970414201186
+            },
+            {
+              "k": 1.25,
+              "context_size": 127,
+              "recall": 0.35625,
+              "precision": 0.44881889763779526
+            },
+            {
+              "k": 1.5,
+              "context_size": 89,
+              "recall": 0.26875,
+              "precision": 0.48314606741573035
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.13723603290987757,
+          "qq_r2": 0.815251217742983,
+          "skewness": 2.3804442148932887,
+          "kurtosis": 9.347118074663992,
+          "mean": 50.390625,
+          "std": 21.726472323167766,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 857,
+              "recall": 0.99375,
+              "precision": 0.1855309218203034
+            },
+            {
+              "k": -0.25,
+              "context_size": 671,
+              "recall": 0.975,
+              "precision": 0.23248882265275708
+            },
+            {
+              "k": 0.0,
+              "context_size": 478,
+              "recall": 0.9375,
+              "precision": 0.3138075313807531
+            },
+            {
+              "k": 0.25,
+              "context_size": 363,
+              "recall": 0.85,
+              "precision": 0.3746556473829201
+            },
+            {
+              "k": 0.5,
+              "context_size": 261,
+              "recall": 0.7,
+              "precision": 0.42911877394636017
+            },
+            {
+              "k": 0.75,
+              "context_size": 203,
+              "recall": 0.59375,
+              "precision": 0.46798029556650245
+            },
+            {
+              "k": 1.0,
+              "context_size": 143,
+              "recall": 0.46875,
+              "precision": 0.5244755244755245
+            },
+            {
+              "k": 1.25,
+              "context_size": 111,
+              "recall": 0.40625,
+              "precision": 0.5855855855855856
+            },
+            {
+              "k": 1.5,
+              "context_size": 89,
+              "recall": 0.35625,
+              "precision": 0.6404494382022472
+            }
+          ]
+        },
+        {
+          "config": "N500_steps128_alpha0.3_beta0.5_T1.1_gamma0.95_modesoftmax_jump0.05_fixed0",
+          "ks_distance": 0.11684452713956539,
+          "qq_r2": 0.830056065413207,
+          "skewness": 2.3768765652387183,
+          "kurtosis": 10.451970330187777,
+          "mean": 50.390625,
+          "std": 22.53543542089602,
+          "thresholds": [
+            {
+              "k": -0.5,
+              "context_size": 828,
+              "recall": 1.0,
+              "precision": 0.1932367149758454
+            },
+            {
+              "k": -0.25,
+              "context_size": 675,
+              "recall": 0.98125,
+              "precision": 0.2325925925925926
+            },
+            {
+              "k": 0.0,
+              "context_size": 509,
+              "recall": 0.95625,
+              "precision": 0.3005893909626719
+            },
+            {
+              "k": 0.25,
+              "context_size": 369,
+              "recall": 0.85,
+              "precision": 0.3685636856368564
+            },
+            {
+              "k": 0.5,
+              "context_size": 289,
+              "recall": 0.71875,
+              "precision": 0.39792387543252594
+            },
+            {
+              "k": 0.75,
+              "context_size": 205,
+              "recall": 0.59375,
+              "precision": 0.4634146341463415
+            },
+            {
+              "k": 1.0,
+              "context_size": 153,
+              "recall": 0.45,
+              "precision": 0.47058823529411764
+            },
+            {
+              "k": 1.25,
+              "context_size": 116,
+              "recall": 0.36875,
+              "precision": 0.5086206896551724
+            },
+            {
+              "k": 1.5,
+              "context_size": 83,
+              "recall": 0.3125,
+              "precision": 0.6024096385542169
+            }
+          ]
+        }
+      ],
+      "size_ratio_k0_to_k05": 0.57411188240098,
+      "recall_drop_k0_to_k05": 0.20124999999999993
+    },
+    "comparison": {
+      "reference": "simple_graph",
+      "candidate": "complex_graph",
+      "context_size_ratio_k0_5": 2.3433333333333333,
+      "recall_delta_candidate_k0_5_vs_candidate_k0": -0.20124999999999993
+    }
+  },
+  "threshold_grid": [
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5
+  ],
+  "seeds_per_scenario": 5
+}

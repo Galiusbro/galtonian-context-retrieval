@@ -1,0 +1,29 @@
+dataset:
+  path: data/nq_sample.jsonl
+  batch_size: 8
+  top_k: 20
+
+retrievers:
+  - name: random_baseline
+    type: random
+    params:
+      seed: 7
+  - name: gcr_candidate
+    type: gcr
+    params:
+      graph_path: graphs/nq_graph_sample.npz
+      mapping_path: graphs/nq_graph_mapping.json
+      particles: 500
+      max_steps: 128
+      alpha: 0.3
+      beta: 0.5
+      temperature: 1.1
+      gamma: 0.95
+      threshold_k: 0.5
+      random_jump_prob: 0.05
+      min_contexts: 5
+
+metrics:
+  ks: [5, 10, 20]
+
+output_dir: phase3/results/nq_smoke

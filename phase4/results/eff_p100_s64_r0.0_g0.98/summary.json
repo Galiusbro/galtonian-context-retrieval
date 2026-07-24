@@ -1,0 +1,60 @@
+{
+  "dataset": {
+    "batch_size": 8,
+    "path": "phase3/data/hotpotqa_sample_with_embeddings.jsonl",
+    "top_k": 20
+  },
+  "retrievers": [
+    {
+      "name": "random_baseline",
+      "metrics": {
+        "average_context_size": 20.0,
+        "coverage_rate": 0.16,
+        "recall@5": 0.02,
+        "recall@10": 0.04,
+        "recall@20": 0.08,
+        "precision@5": 0.008,
+        "precision@10": 0.008,
+        "precision@20": 0.008,
+        "ndcg@5": 0.02861353116146786,
+        "ndcg@10": 0.04175827481690793,
+        "ndcg@20": 0.06111807546552992,
+        "latency_sec": 0.003347124991705641
+      }
+    },
+    {
+      "name": "bm25_baseline",
+      "metrics": {
+        "average_context_size": 20.0,
+        "coverage_rate": 0.98,
+        "recall@5": 0.64,
+        "recall@10": 0.78,
+        "recall@20": 0.87,
+        "precision@5": 0.256,
+        "precision@10": 0.15600000000000006,
+        "precision@20": 0.08700000000000001,
+        "ndcg@5": 0.810522753152837,
+        "ndcg@10": 0.7935321846579023,
+        "ndcg@20": 0.765532274820924,
+        "latency_sec": 0.04454137498396449
+      }
+    },
+    {
+      "name": "gcr_optimized",
+      "metrics": {
+        "average_context_size": 20.0,
+        "coverage_rate": 0.9,
+        "recall@5": 0.2,
+        "recall@10": 0.37,
+        "recall@20": 0.6,
+        "precision@5": 0.08000000000000002,
+        "precision@10": 0.07400000000000004,
+        "precision@20": 0.05999999999999997,
+        "ndcg@5": 0.22029244692392813,
+        "ndcg@10": 0.30035773042024155,
+        "ndcg@20": 0.3697556109593657,
+        "latency_sec": 5.905514082987793
+      }
+    }
+  ]
+}

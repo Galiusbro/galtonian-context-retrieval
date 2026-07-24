@@ -1,0 +1,494 @@
+[
+  {
+    "n_particles": 50,
+    "mean": 5.052083333333333,
+    "std": 4.00616657912801,
+    "median": 4.0,
+    "zero_fraction": 0.0375,
+    "ks_distance": 0.18526543511146532,
+    "shapiro_p_value": 3.592583292085124e-32,
+    "qq_r2": 0.8001026208899651,
+    "bell_score": 1.0951342259391796,
+    "within_sigma": {
+      "within_1sigma": 80.3030303030303,
+      "within_2sigma": 95.88744588744589,
+      "within_3sigma": 98.26839826839827
+    },
+    "thresholds": [
+      {
+        "k": -0.5,
+        "threshold": 3.049000043769328,
+        "context_size": 556,
+        "recall": 0.9833333333333333,
+        "precision": 0.21223021582733814
+      },
+      {
+        "k": -0.25,
+        "threshold": 4.050541688551331,
+        "context_size": 431,
+        "recall": 0.9416666666666667,
+        "precision": 0.26218097447795824
+      },
+      {
+        "k": 0.0,
+        "threshold": 5.052083333333333,
+        "context_size": 314,
+        "recall": 0.9166666666666666,
+        "precision": 0.3503184713375796
+      },
+      {
+        "k": 0.25,
+        "threshold": 6.0536249781153355,
+        "context_size": 243,
+        "recall": 0.8583333333333333,
+        "precision": 0.42386831275720166
+      },
+      {
+        "k": 0.5,
+        "threshold": 7.055166622897338,
+        "context_size": 178,
+        "recall": 0.7583333333333333,
+        "precision": 0.5112359550561798
+      },
+      {
+        "k": 0.75,
+        "threshold": 8.05670826767934,
+        "context_size": 137,
+        "recall": 0.675,
+        "precision": 0.5912408759124088
+      },
+      {
+        "k": 1.0,
+        "threshold": 9.058249912461342,
+        "context_size": 103,
+        "recall": 0.5416666666666666,
+        "precision": 0.6310679611650486
+      },
+      {
+        "k": 1.25,
+        "threshold": 10.059791557243345,
+        "context_size": 80,
+        "recall": 0.44166666666666665,
+        "precision": 0.6625
+      },
+      {
+        "k": 1.5,
+        "threshold": 11.061333202025349,
+        "context_size": 62,
+        "recall": 0.39166666666666666,
+        "precision": 0.7580645161290323
+      }
+    ],
+    "simulation_time_sec": 0.07997029199032113
+  },
+  {
+    "n_particles": 100,
+    "mean": 10.104166666666666,
+    "std": 7.722503866766415,
+    "median": 8.0,
+    "zero_fraction": 0.005208333333333333,
+    "ks_distance": 0.18525459064814953,
+    "shapiro_p_value": 6.295140934157027e-35,
+    "qq_r2": 0.7621687279697269,
+    "bell_score": 1.1218695800171816,
+    "within_sigma": {
+      "within_1sigma": 84.29319371727748,
+      "within_2sigma": 95.39267015706805,
+      "within_3sigma": 98.01047120418848
+    },
+    "thresholds": [
+      {
+        "k": -0.5,
+        "threshold": 6.242914733283459,
+        "context_size": 631,
+        "recall": 0.9916666666666667,
+        "precision": 0.18858954041204437
+      },
+      {
+        "k": -0.25,
+        "threshold": 8.173540699975062,
+        "context_size": 442,
+        "recall": 0.9833333333333333,
+        "precision": 0.2669683257918552
+      },
+      {
+        "k": 0.0,
+        "threshold": 10.104166666666666,
+        "context_size": 317,
+        "recall": 0.9666666666666667,
+        "precision": 0.3659305993690852
+      },
+      {
+        "k": 0.25,
+        "threshold": 12.03479263335827,
+        "context_size": 217,
+        "recall": 0.9333333333333333,
+        "precision": 0.5161290322580645
+      },
+      {
+        "k": 0.5,
+        "threshold": 13.965418600049873,
+        "context_size": 185,
+        "recall": 0.9083333333333333,
+        "precision": 0.5891891891891892
+      },
+      {
+        "k": 0.75,
+        "threshold": 15.896044566741477,
+        "context_size": 140,
+        "recall": 0.8333333333333334,
+        "precision": 0.7142857142857143
+      },
+      {
+        "k": 1.0,
+        "threshold": 17.82667053343308,
+        "context_size": 116,
+        "recall": 0.7333333333333333,
+        "precision": 0.7586206896551724
+      },
+      {
+        "k": 1.25,
+        "threshold": 19.757296500124685,
+        "context_size": 92,
+        "recall": 0.6333333333333333,
+        "precision": 0.8260869565217391
+      },
+      {
+        "k": 1.5,
+        "threshold": 21.68792246681629,
+        "context_size": 65,
+        "recall": 0.5,
+        "precision": 0.9230769230769231
+      }
+    ],
+    "simulation_time_sec": 0.15060825002728961
+  },
+  {
+    "n_particles": 200,
+    "mean": 20.208333333333332,
+    "std": 14.033899929179423,
+    "median": 16.0,
+    "zero_fraction": 0.0,
+    "ks_distance": 0.1858405208358329,
+    "shapiro_p_value": 1.6688771552702416e-35,
+    "qq_r2": 0.7531581950526846,
+    "bell_score": 1.1349651702786376,
+    "within_sigma": {
+      "within_1sigma": 85.83333333333333,
+      "within_2sigma": 95.72916666666667,
+      "within_3sigma": 98.125
+    },
+    "thresholds": [
+      {
+        "k": -0.5,
+        "threshold": 13.19138336874362,
+        "context_size": 646,
+        "recall": 1.0,
+        "precision": 0.18575851393188855
+      },
+      {
+        "k": -0.25,
+        "threshold": 16.699858351038475,
+        "context_size": 466,
+        "recall": 1.0,
+        "precision": 0.2575107296137339
+      },
+      {
+        "k": 0.0,
+        "threshold": 20.208333333333332,
+        "context_size": 315,
+        "recall": 0.9916666666666667,
+        "precision": 0.37777777777777777
+      },
+      {
+        "k": 0.25,
+        "threshold": 23.71680831562819,
+        "context_size": 233,
+        "recall": 0.975,
+        "precision": 0.5021459227467812
+      },
+      {
+        "k": 0.5,
+        "threshold": 27.225283297923042,
+        "context_size": 177,
+        "recall": 0.9333333333333333,
+        "precision": 0.632768361581921
+      },
+      {
+        "k": 0.75,
+        "threshold": 30.7337582802179,
+        "context_size": 147,
+        "recall": 0.875,
+        "precision": 0.7142857142857143
+      },
+      {
+        "k": 1.0,
+        "threshold": 34.242233262512755,
+        "context_size": 109,
+        "recall": 0.7583333333333333,
+        "precision": 0.8348623853211009
+      },
+      {
+        "k": 1.25,
+        "threshold": 37.75070824480761,
+        "context_size": 88,
+        "recall": 0.6583333333333333,
+        "precision": 0.8977272727272727
+      },
+      {
+        "k": 1.5,
+        "threshold": 41.25918322710247,
+        "context_size": 72,
+        "recall": 0.5416666666666666,
+        "precision": 0.9027777777777778
+      }
+    ],
+    "simulation_time_sec": 0.29465595801593736
+  },
+  {
+    "n_particles": 500,
+    "mean": 50.520833333333336,
+    "std": 35.23633871406366,
+    "median": 40.0,
+    "zero_fraction": 0.0,
+    "ks_distance": 0.19367460780245704,
+    "shapiro_p_value": 6.4131100962944725e-37,
+    "qq_r2": 0.7262700421252481,
+    "bell_score": 1.1423987358101135,
+    "within_sigma": {
+      "within_1sigma": 87.29166666666667,
+      "within_2sigma": 95.10416666666667,
+      "within_3sigma": 97.60416666666667
+    },
+    "thresholds": [
+      {
+        "k": -0.5,
+        "threshold": 32.902663976301504,
+        "context_size": 658,
+        "recall": 1.0,
+        "precision": 0.182370820668693
+      },
+      {
+        "k": -0.25,
+        "threshold": 41.71174865481742,
+        "context_size": 452,
+        "recall": 1.0,
+        "precision": 0.26548672566371684
+      },
+      {
+        "k": 0.0,
+        "threshold": 50.520833333333336,
+        "context_size": 300,
+        "recall": 1.0,
+        "precision": 0.4
+      },
+      {
+        "k": 0.25,
+        "threshold": 59.32991801184925,
+        "context_size": 216,
+        "recall": 1.0,
+        "precision": 0.5555555555555556
+      },
+      {
+        "k": 0.5,
+        "threshold": 68.13900269036517,
+        "context_size": 166,
+        "recall": 0.9583333333333334,
+        "precision": 0.6927710843373494
+      },
+      {
+        "k": 0.75,
+        "threshold": 76.94808736888109,
+        "context_size": 140,
+        "recall": 0.9,
+        "precision": 0.7714285714285715
+      },
+      {
+        "k": 1.0,
+        "threshold": 85.757172047397,
+        "context_size": 112,
+        "recall": 0.7833333333333333,
+        "precision": 0.8392857142857143
+      },
+      {
+        "k": 1.25,
+        "threshold": 94.56625672591292,
+        "context_size": 91,
+        "recall": 0.675,
+        "precision": 0.8901098901098901
+      },
+      {
+        "k": 1.5,
+        "threshold": 103.37534140442884,
+        "context_size": 71,
+        "recall": 0.5333333333333333,
+        "precision": 0.9014084507042254
+      }
+    ],
+    "simulation_time_sec": 0.7359168749826495
+  },
+  {
+    "n_particles": 1000,
+    "mean": 101.04166666666667,
+    "std": 72.60377869336799,
+    "median": 78.0,
+    "zero_fraction": 0.0,
+    "ks_distance": 0.21708241947356854,
+    "shapiro_p_value": 8.136985233891985e-39,
+    "qq_r2": 0.6860875879571307,
+    "bell_score": 1.1536700206398347,
+    "within_sigma": {
+      "within_1sigma": 88.75,
+      "within_2sigma": 95.20833333333333,
+      "within_3sigma": 97.70833333333333
+    },
+    "thresholds": [
+      {
+        "k": -0.5,
+        "threshold": 64.73977731998268,
+        "context_size": 656,
+        "recall": 1.0,
+        "precision": 0.18292682926829268
+      },
+      {
+        "k": -0.25,
+        "threshold": 82.89072199332468,
+        "context_size": 442,
+        "recall": 1.0,
+        "precision": 0.27149321266968324
+      },
+      {
+        "k": 0.0,
+        "threshold": 101.04166666666667,
+        "context_size": 282,
+        "recall": 1.0,
+        "precision": 0.425531914893617
+      },
+      {
+        "k": 0.25,
+        "threshold": 119.19261134000867,
+        "context_size": 200,
+        "recall": 1.0,
+        "precision": 0.6
+      },
+      {
+        "k": 0.5,
+        "threshold": 137.34355601335068,
+        "context_size": 159,
+        "recall": 0.9916666666666667,
+        "precision": 0.7484276729559748
+      },
+      {
+        "k": 0.75,
+        "threshold": 155.49450068669267,
+        "context_size": 136,
+        "recall": 0.925,
+        "precision": 0.8161764705882353
+      },
+      {
+        "k": 1.0,
+        "threshold": 173.64544536003467,
+        "context_size": 108,
+        "recall": 0.8083333333333333,
+        "precision": 0.8981481481481481
+      },
+      {
+        "k": 1.25,
+        "threshold": 191.79639003337667,
+        "context_size": 91,
+        "recall": 0.6916666666666667,
+        "precision": 0.9120879120879121
+      },
+      {
+        "k": 1.5,
+        "threshold": 209.94733470671866,
+        "context_size": 68,
+        "recall": 0.5333333333333333,
+        "precision": 0.9411764705882353
+      }
+    ],
+    "simulation_time_sec": 1.4236555419920478
+  },
+  {
+    "n_particles": 2000,
+    "mean": 202.08333333333334,
+    "std": 146.53655450281187,
+    "median": 157.0,
+    "zero_fraction": 0.0,
+    "ks_distance": 0.21786700314841134,
+    "shapiro_p_value": 3.074072078935775e-39,
+    "qq_r2": 0.6765277708600916,
+    "bell_score": 1.1479779411764706,
+    "within_sigma": {
+      "within_1sigma": 88.125,
+      "within_2sigma": 95.0,
+      "within_3sigma": 97.8125
+    },
+    "thresholds": [
+      {
+        "k": -0.5,
+        "threshold": 128.81505608192742,
+        "context_size": 656,
+        "recall": 1.0,
+        "precision": 0.18292682926829268
+      },
+      {
+        "k": -0.25,
+        "threshold": 165.44919470763037,
+        "context_size": 427,
+        "recall": 1.0,
+        "precision": 0.2810304449648712
+      },
+      {
+        "k": 0.0,
+        "threshold": 202.08333333333334,
+        "context_size": 274,
+        "recall": 1.0,
+        "precision": 0.43795620437956206
+      },
+      {
+        "k": 0.25,
+        "threshold": 238.71747195903632,
+        "context_size": 198,
+        "recall": 1.0,
+        "precision": 0.6060606060606061
+      },
+      {
+        "k": 0.5,
+        "threshold": 275.35161058473926,
+        "context_size": 160,
+        "recall": 1.0,
+        "precision": 0.75
+      },
+      {
+        "k": 0.75,
+        "threshold": 311.98574921044224,
+        "context_size": 129,
+        "recall": 0.925,
+        "precision": 0.8604651162790697
+      },
+      {
+        "k": 1.0,
+        "threshold": 348.6198878361452,
+        "context_size": 114,
+        "recall": 0.8416666666666667,
+        "precision": 0.8859649122807017
+      },
+      {
+        "k": 1.25,
+        "threshold": 385.2540264618482,
+        "context_size": 88,
+        "recall": 0.675,
+        "precision": 0.9204545454545454
+      },
+      {
+        "k": 1.5,
+        "threshold": 421.8881650875511,
+        "context_size": 69,
+        "recall": 0.5416666666666666,
+        "precision": 0.9420289855072463
+      }
+    ],
+    "simulation_time_sec": 2.8257949580147397
+  }
+]
